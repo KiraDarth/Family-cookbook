@@ -143,7 +143,7 @@
     "unit": ""
    }
   ],
-  "intro": "Schoko-Cupcakes mit gehackten Schoko-Sandwichkeksen im Teig und im Frosting.",
+  "intro": "",
   "parentId": "schoko-cupcakes",
   "servings": 12,
   "source": "Vegan Cupcakes Take Over the World, Variante «Cookies 'n' Cream Cupcakes», S. 38–39",
@@ -320,7 +320,7 @@
     "unit": "TL"
    }
   ],
-  "intro": "Nudeln in einer cremigen, scharf-säuerlichen Tofusauce, darüber knusprig-würzige Tofubrösel. Zweimal Tofu, ganz ohne Rahm.",
+  "intro": "",
   "servings": 2,
   "source": "TikTok-Video (per Sprachnotiz beschrieben)",
   "status": "entwurf",
@@ -436,7 +436,7 @@
     "unit": ""
    }
   ],
-  "intro": "Schnelle, fluffige Waffeln ganz ohne Ei: aussen leicht knusprig, innen weich. In 15 Minuten auf dem Tisch.",
+  "intro": "Perfekte, fluffige Waffeln ohne Ei: aussen knusprig, innen weich. Schnell gemacht, mit einfachen Zutaten. Frisch aus dem Waffeleisen geniessen oder für später einfrieren.",
   "servings": 12,
   "source": "https://oursliceofhome.com/egg-free-waffles/",
   "status": "bestaetigt",
@@ -1637,7 +1637,7 @@
    "Chinesisch"
   ],
   "title": "Rote Bohnenpaste",
-  "intro": "Süsse, nussige Paste aus roten Bohnen. Klassische Füllung für Mooncakes und Bao.",
+  "intro": "",
   "servings": 1,
   "yieldUnit": "Portion",
   "ingredients": [
@@ -1747,7 +1747,7 @@
    "Chinesisch"
   ],
   "title": "Moderne Lotussamenpaste",
-  "intro": "Helle, feine Lotuspaste aus nur drei Zutaten. Füllung für Tausend-Schichten-Mooncakes und andere Mooncakes.",
+  "intro": "",
   "servings": 1,
   "yieldUnit": "Portion",
   "ingredients": [
@@ -1881,7 +1881,7 @@
    "Chinesisch"
   ],
   "title": "Mooncake-Streiche ohne Ei",
-  "intro": "Glänzende, goldbraune Streiche für gebackene Mooncakes, ganz ohne Ei. Sojamilch bräunt ähnlich wie Ei, der Sirup bringt zusätzlich Farbe und Glanz.",
+  "intro": "",
   "servings": 12,
   "yieldUnit": "Mooncakes",
   "ingredients": [
@@ -2351,7 +2351,7 @@
    "Chinesisch"
   ],
   "title": "Salzeigelb-Custard",
-  "intro": "Cremige, leicht salzige Custard-Füllung mit gesalzenem Eigelb, im Topf gekocht. Füllung für Snow-Skin-Mooncakes.",
+  "intro": "",
   "servings": 15,
   "yieldUnit": "Mooncakes",
   "ingredients": [
@@ -3103,7 +3103,7 @@
   "historyCount": 0,
   "status": "entwurf",
   "title": "Orangen-Vanille-Wackelpudding",
-  "intro": "Elegantes Dessert zum Stürzen: zarte Vanille-Tonka-Milch trifft auf fruchtige Orange. Nach dem Stürzen liegt die Orange unten und die Vanille oben.",
+  "intro": "Elegantes Dessert zum Stürzen. Zarte Vanille-Tonka-Milch trifft auf fruchtige Orange. Wackelig, frisch und stabil genug, um als schöne Form auf dem Teller zu stehen.",
   "servings": 5,
   "yieldUnit": "Portionen",
   "prepTime": "25 Min",
