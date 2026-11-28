@@ -1771,5 +1771,229 @@
    "tips": "Messlöffel: EL = 15 ml, TL = 5 ml, ½ TL = 2,5 ml. Genormte Messlöffel verwenden und glatt abstreichen, ausser wenn ausdrücklich «gehäuft» angegeben.\n\nZu nass? Trockene Zutaten nur TL-weise ergänzen, bis der Teig formbar ist.\n\nZu trocken oder bröselig (z.B. weil der Satz sehr gut ausgepresst ist)? Nussige Milch je 1 TL einkneten, bis der Teig beim Zusammendrücken hält, insgesamt höchstens 4 TL. Hält er dann noch nicht, 1 TL Honig oder 1 TL geschmolzenes Kokosfett ergänzen. Test: eine Kugel formen und flachdrücken. Reisst sie nur leicht am Rand, passt der Teig. Mehr Flüssigkeit lässt die Cookies breitlaufen.\n\nFeuchten Satz direkt verwenden oder höchstens 1–2 Tage gut gekühlt lagern. Alternativ portionsweise einfrieren.",
    "source": "Die kleine Satzküche (PDF), Rezept 7 von 9"
   }
+ },
+ "asvvcw79ptopv5": {
+  "recipeId": "eifreie-waffeln",
+  "at": "2026-11-28T16:58:22.000Z",
+  "type": "aenderung",
+  "note": "Teigmenge pro Waffel an unser Waffeleisen angepasst (40 statt 60 ml, ergibt 12 Waffeln)",
+  "prev": {
+   "title": "Fluffige Waffeln ohne Ei",
+   "intro": "Schnelle, fluffige Waffeln ganz ohne Ei: aussen leicht knusprig, innen weich. In 15 Minuten auf dem Tisch.",
+   "servings": 12,
+   "yieldUnit": "kleine Waffeln",
+   "time": "15 Min",
+   "prepTime": "",
+   "restTime": "",
+   "cookTime": "",
+   "topics": [],
+   "ingredients": [
+    {
+     "heading": "Nasse Zutaten"
+    },
+    {
+     "amount": "480",
+     "name": "Vollmilch",
+     "note": "zimmerwarm",
+     "unit": "ml",
+     "orig": {
+      "amount": "2",
+      "unit": "Cup"
+     }
+    },
+    {
+     "amount": "55",
+     "name": "ungesalzene Butter",
+     "note": "geschmolzen",
+     "unit": "g",
+     "orig": {
+      "amount": "4",
+      "unit": "EL"
+     }
+    },
+    {
+     "amount": "2",
+     "name": "neutrales Öl",
+     "note": "z.B. Avocado- oder Rapsöl",
+     "unit": "EL"
+    },
+    {
+     "amount": "2",
+     "name": "Vanilleextrakt",
+     "note": "",
+     "unit": "TL"
+    },
+    {
+     "heading": "Trockene Zutaten"
+    },
+    {
+     "amount": "260",
+     "name": "Weissmehl",
+     "note": "",
+     "unit": "g",
+     "orig": {
+      "amount": "2",
+      "unit": "Cup"
+     }
+    },
+    {
+     "amount": "4",
+     "name": "Backpulver",
+     "note": "",
+     "unit": "TL"
+    },
+    {
+     "amount": "8",
+     "name": "Zucker",
+     "note": "",
+     "unit": "g",
+     "orig": {
+      "amount": "2",
+      "unit": "TL"
+     }
+    },
+    {
+     "amount": "3",
+     "name": "Salz",
+     "note": "",
+     "unit": "g",
+     "orig": {
+      "amount": "½",
+      "unit": "TL"
+     }
+    },
+    {
+     "heading": "Zum Backen"
+    },
+    {
+     "amount": "",
+     "name": "Backtrennspray oder Öl",
+     "note": "für das Waffeleisen",
+     "unit": ""
+    }
+   ],
+   "steps": [
+    "## Nasse Zutaten",
+    "In einer grossen Schüssel die zimmerwarme Milch, die geschmolzene Butter, das Öl und den Vanilleextrakt verrühren.",
+    "## Trockene Zutaten",
+    "In einer kleineren Schüssel Mehl, Backpulver, Zucker und Salz vermischen.",
+    "Die trockenen Zutaten zu den nassen geben und nur so lange rühren, bis alles knapp verbunden ist. Kleine Klümpchen sind in Ordnung. Den Teig 3–4 Minuten ruhen lassen, damit er etwas eindickt. Währenddessen das Waffeleisen vorheizen.",
+    "## Backen",
+    "Das Waffeleisen mit Backtrennspray einsprühen oder dünn mit Öl bestreichen. Pro kleine Waffel 60 ml Teig (¼ Cup) in die Mitte des Eisens giessen, bei grösseren Eisen entsprechend mehr.",
+    "Nach Angabe des Waffeleisens backen (bei einem kleinen Eisen etwa 2–3 Minuten), bis die Waffeln goldbraun und aussen leicht knusprig sind.",
+    "Heiss servieren, z.B. mit Ahornsirup, Butter, Beeren, Puderzucker oder Nussmus."
+   ],
+   "tips": "Milchfrei: Soja-, Mandel- oder Hafermilch statt Vollmilch, vegane Butter oder neutrales Öl statt Butter. Kokosmilch wird im Originalrezept nicht empfohlen.\n\nStatt Zucker gehen auch Honig oder Ahornsirup. Mit gesalzener Butter das Salz weglassen.\n\nAufbewahren: ganz auskühlen lassen, luftdicht im Kühlschrank bis 4 Tage. Zum Einfrieren mit Backpapier zwischen den Lagen in einen Gefrierbeutel geben. Im Toaster aufbacken, auch direkt aus dem Tiefkühler.\n\nUS-Mengen umgerechnet: 1 Cup = 240 ml, 4 EL Butter = 55 g. Messlöffel: EL = 15 ml, TL = 5 ml, glatt abstreichen.",
+   "source": "https://oursliceofhome.com/egg-free-waffles/"
+  },
+  "snapshot": {
+   "title": "Fluffige Waffeln ohne Ei",
+   "intro": "Schnelle, fluffige Waffeln ganz ohne Ei: aussen leicht knusprig, innen weich. In 15 Minuten auf dem Tisch.",
+   "servings": 12,
+   "yieldUnit": "kleine Waffeln",
+   "time": "15 Min",
+   "prepTime": "",
+   "restTime": "",
+   "cookTime": "",
+   "topics": [],
+   "ingredients": [
+    {
+     "heading": "Nasse Zutaten"
+    },
+    {
+     "amount": "480",
+     "name": "Vollmilch",
+     "note": "zimmerwarm",
+     "unit": "ml",
+     "orig": {
+      "amount": "2",
+      "unit": "Cup"
+     }
+    },
+    {
+     "amount": "55",
+     "name": "ungesalzene Butter",
+     "note": "geschmolzen",
+     "unit": "g",
+     "orig": {
+      "amount": "4",
+      "unit": "EL"
+     }
+    },
+    {
+     "amount": "2",
+     "name": "neutrales Öl",
+     "note": "z.B. Avocado- oder Rapsöl",
+     "unit": "EL"
+    },
+    {
+     "amount": "2",
+     "name": "Vanilleextrakt",
+     "note": "",
+     "unit": "TL"
+    },
+    {
+     "heading": "Trockene Zutaten"
+    },
+    {
+     "amount": "260",
+     "name": "Weissmehl",
+     "note": "",
+     "unit": "g",
+     "orig": {
+      "amount": "2",
+      "unit": "Cup"
+     }
+    },
+    {
+     "amount": "4",
+     "name": "Backpulver",
+     "note": "",
+     "unit": "TL"
+    },
+    {
+     "amount": "8",
+     "name": "Zucker",
+     "note": "",
+     "unit": "g",
+     "orig": {
+      "amount": "2",
+      "unit": "TL"
+     }
+    },
+    {
+     "amount": "3",
+     "name": "Salz",
+     "note": "",
+     "unit": "g",
+     "orig": {
+      "amount": "½",
+      "unit": "TL"
+     }
+    },
+    {
+     "heading": "Zum Backen"
+    },
+    {
+     "amount": "",
+     "name": "Backtrennspray oder Öl",
+     "note": "für das Waffeleisen",
+     "unit": ""
+    }
+   ],
+   "steps": [
+    "## Nasse Zutaten",
+    "In einer grossen Schüssel die zimmerwarme Milch, die geschmolzene Butter, das Öl und den Vanilleextrakt verrühren.",
+    "## Trockene Zutaten",
+    "In einer kleineren Schüssel Mehl, Backpulver, Zucker und Salz vermischen.",
+    "Die trockenen Zutaten zu den nassen geben und nur so lange rühren, bis alles knapp verbunden ist. Kleine Klümpchen sind in Ordnung. Den Teig 3–4 Minuten ruhen lassen, damit er etwas eindickt. Währenddessen das Waffeleisen vorheizen.",
+    "## Backen",
+    "Das Waffeleisen mit Backtrennspray einsprühen oder dünn mit Öl bestreichen. Pro Waffel 40 ml Teig (2 EL + 2 TL) in die Mitte des Eisens giessen.",
+    "Nach Angabe des Waffeleisens backen (bei einem kleinen Eisen etwa 2–3 Minuten), bis die Waffeln goldbraun und aussen leicht knusprig sind.",
+    "Heiss servieren, z.B. mit Ahornsirup, Butter, Beeren, Puderzucker oder Nussmus."
+   ],
+   "tips": "Milchfrei: Soja-, Mandel- oder Hafermilch statt Vollmilch, vegane Butter oder neutrales Öl statt Butter. Kokosmilch wird im Originalrezept nicht empfohlen.\n\nStatt Zucker gehen auch Honig oder Ahornsirup. Mit gesalzener Butter das Salz weglassen.\n\nAufbewahren: ganz auskühlen lassen, luftdicht im Kühlschrank bis 4 Tage. Zum Einfrieren mit Backpapier zwischen den Lagen in einen Gefrierbeutel geben. Im Toaster aufbacken, auch direkt aus dem Tiefkühler.\n\nUS-Mengen umgerechnet: 1 Cup = 240 ml, 4 EL Butter = 55 g. Messlöffel: EL = 15 ml, TL = 5 ml, glatt abstreichen.",
+   "source": "https://oursliceofhome.com/egg-free-waffles/"
+  }
  }
 }
