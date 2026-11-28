@@ -54,7 +54,8 @@
    "name": "Butter",
    "oberbegriff": "Butter",
    "schreibweisen": [
-    "ungesalzene Butter"
+    "ungesalzene Butter",
+    "Butter"
    ],
    "vorrat": false,
    "einkaufen": true
@@ -765,6 +766,59 @@
    ],
    "vorrat": false,
    "einkaufen": true
+  },
+  {
+   "name": "Naturjoghurt",
+   "oberbegriff": "Milch",
+   "schreibweisen": [
+    "Naturjoghurt"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Quark",
+   "oberbegriff": "Milch",
+   "schreibweisen": [
+    "Halbfettquark",
+    "Quark"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Rahm",
+   "oberbegriff": "Milch",
+   "schreibweisen": [
+    "Vollrahm",
+    "Rahm"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Mascarpone",
+   "oberbegriff": "Käse",
+   "schreibweisen": [
+    "Mascarpone"
+   ],
+   "vorrat": false,
+   "einkaufen": true,
+   "auchUnter": [
+    "Milch"
+   ]
+  },
+  {
+   "name": "Vanillezucker",
+   "oberbegriff": "Zucker",
+   "schreibweisen": [
+    "Vanillezucker"
+   ],
+   "vorrat": false,
+   "einkaufen": true,
+   "auchUnter": [
+    "Aromen"
+   ]
   }
  ],
  "regeln": [

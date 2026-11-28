@@ -3247,5 +3247,406 @@
    "14": "Nach dem Stürzen liegt die Orange unten und die Vanille oben."
   },
   "tips": "Warum Tonkabohne: Sie bringt eine warme, leicht mandelige Note, die wunderbar mit Vanille und Orange harmoniert.\n\nAufbewahrung: Im Kühlschrank abgedeckt 3 Tage haltbar."
+ },
+ "orangenkuchen-ohne-ei": {
+  "createdAt": "2026-11-28T21:30:00.000Z",
+  "updatedAt": "2026-11-28T21:30:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "Orangenkuchen ohne Ei",
+  "intro": "",
+  "servings": 1,
+  "yieldUnit": "Springform (26 cm)",
+  "prepTime": "25 Min",
+  "cookTime": "50 Min",
+  "restTime": "2 Std",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Kuchen & Torten",
+  "keywords": [
+   "Kuchen",
+   "Orange",
+   "Ohne Ei",
+   "Rührkuchen"
+  ],
+  "source": "Eigene Kreation von Nitai (ca. 2018), 2026 rekonstruiert; Boden angelehnt an Aurélie Bastian, franzoesischkochen.de, «Orangenkuchen aus Frankreich», ohne Ei",
+  "ingredients": [
+   {
+    "heading": "Teig"
+   },
+   {
+    "amount": "250",
+    "unit": "g",
+    "name": "Weissmehl",
+    "note": ""
+   },
+   {
+    "amount": "2",
+    "unit": "TL",
+    "name": "Backpulver",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Natron",
+    "note": ""
+   },
+   {
+    "amount": "1",
+    "unit": "Prise",
+    "name": "Salz",
+    "note": ""
+   },
+   {
+    "amount": "180",
+    "unit": "g",
+    "name": "Zucker",
+    "note": ""
+   },
+   {
+    "amount": "2",
+    "unit": "",
+    "name": "Bio-Orange",
+    "note": "nur der Abrieb"
+   },
+   {
+    "amount": "180",
+    "unit": "g",
+    "name": "Butter",
+    "note": "geschmolzen und leicht abgekühlt"
+   },
+   {
+    "amount": "200",
+    "unit": "g",
+    "name": "Naturjoghurt",
+    "note": "Raumtemperatur"
+   },
+   {
+    "amount": "100",
+    "unit": "ml",
+    "name": "Orangensaft",
+    "note": "frisch gepresst"
+   },
+   {
+    "heading": "Orangenscheiben"
+   },
+   {
+    "amount": "3",
+    "unit": "",
+    "name": "Orange",
+    "note": "ohne Schale und weisse Haut"
+   },
+   {
+    "amount": "2",
+    "unit": "EL",
+    "name": "Zucker",
+    "note": ""
+   },
+   {
+    "heading": "Für die Form"
+   },
+   {
+    "amount": "",
+    "unit": "",
+    "name": "Butter",
+    "note": "zum Fetten"
+   }
+  ],
+  "steps": [
+   "## Vorbereiten",
+   "Ofen auf 180 °C Ober-/Unterhitze vorheizen. Den Boden der Springform (26 cm) mit Backpapier belegen und den Rand mit Butter fetten.",
+   "Die Orangen für die Scheiben mit einem scharfen Messer schälen und dabei die weisse Haut ganz entfernen. Quer in 5 mm dicke Scheiben schneiden, Kerne entfernen und auf einem Teller abtropfen lassen.",
+   "## Teig",
+   "Mehl, Backpulver, Natron und Salz in einer Schüssel mischen.",
+   "In einer zweiten Schüssel den Zucker mit dem Orangenabrieb mit den Fingern verreiben, bis er duftet.",
+   "Geschmolzene Butter, Joghurt und Orangensaft dazugeben und glatt rühren.",
+   "Die Mehlmischung dazugeben und nur so lange rühren, bis kein Mehl mehr zu sehen ist.",
+   "Den Teig in die Form füllen und glatt streichen.",
+   "## Belegen und backen",
+   "Die Orangenscheiben dicht an dicht, leicht überlappend, auf den Teig legen und mit 2 EL Zucker bestreuen.",
+   "50 Minuten backen. Mit einem Holzstäbchen zwischen den Scheiben einstechen: Es darf kein feuchter Teig mehr daran kleben.",
+   "In der Form vollständig auskühlen lassen."
+  ],
+  "stepTips": {
+   "2": "Den Saft, der beim Schneiden austritt, auffangen und für den Orangenguss verwenden.",
+   "4": "Durch das Verreiben lösen sich die Aromaöle aus der Schale, der Kuchen schmeckt so deutlich mehr nach Orange.",
+   "6": "Nicht zu lange rühren, sonst wird der Kuchen zäh.",
+   "10": "Die Orangenscheiben sinken beim Backen etwas ein, das ist gewollt.\nWird die Oberfläche zu dunkel, nach 35 Minuten mit Backpapier abdecken."
+  },
+  "tips": "Schmeckt auch allein, ohne Creme und Guss.\n\nDer Teig enthält kein Ei: Joghurt und Natron übernehmen seine Aufgabe. Das Natron reagiert mit Joghurt und Orangensaft und lockert den Teig."
+ },
+ "cremige-orangenschicht": {
+  "createdAt": "2026-11-28T21:30:00.000Z",
+  "updatedAt": "2026-11-28T21:30:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "Cremige Orangenschicht",
+  "intro": "",
+  "servings": 1,
+  "yieldUnit": "Springform (26 cm)",
+  "prepTime": "15 Min",
+  "chapter": "Grundrezepte",
+  "subchapter": "Cremes & Frostings",
+  "keywords": [
+   "Orange",
+   "Orangencreme",
+   "Tortenfüllung",
+   "Ohne Ei"
+  ],
+  "source": "Eigene Kreation von Nitai (ca. 2018), 2026 rekonstruiert",
+  "ingredients": [
+   {
+    "amount": "400",
+    "unit": "ml",
+    "name": "Orangensaft",
+    "note": "frisch gepresst"
+   },
+   {
+    "amount": "1",
+    "unit": "",
+    "name": "Bio-Orange",
+    "note": "nur der Abrieb"
+   },
+   {
+    "amount": "50",
+    "unit": "g",
+    "name": "Zucker",
+    "note": ""
+   },
+   {
+    "amount": "35",
+    "unit": "g",
+    "name": "Maisstärke",
+    "note": ""
+   },
+   {
+    "amount": "1",
+    "unit": "Prise",
+    "name": "Salz",
+    "note": ""
+   },
+   {
+    "amount": "30",
+    "unit": "g",
+    "name": "Butter",
+    "note": "kalt, in Würfeln"
+   }
+  ],
+  "steps": [
+   "Die Maisstärke mit 100 ml vom Orangensaft glatt rühren.",
+   "Den restlichen Orangensaft mit Orangenabrieb, Zucker und Salz in einem Topf aufkochen.",
+   "Die Stärkemischung unter ständigem Rühren dazugeben und 1 Minute köcheln lassen, bis die Masse dick und glänzend ist.",
+   "Vom Herd nehmen und die Butter Würfel für Würfel einrühren. Dadurch wird die Schicht cremig und leicht milchig.",
+   "10 Minuten abkühlen lassen und noch warm verstreichen."
+  ],
+  "stepTips": {
+   "3": "Ständig rühren, sonst setzt die Stärke am Topfboden an.",
+   "5": "Noch warm verstreichen: Kalt wird die Schicht fest und lässt sich nicht mehr glatt verteilen."
+  },
+  "tips": "Eine Art Orangen-Curd ohne Ei, die fest genug ist, um eine Tortenschicht zu tragen."
+ },
+ "quark-mascarpone-creme-orange": {
+  "createdAt": "2026-11-28T21:30:00.000Z",
+  "updatedAt": "2026-11-28T21:30:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "Quark-Mascarpone-Creme mit Orange",
+  "intro": "",
+  "servings": 1,
+  "yieldUnit": "Springform (26 cm)",
+  "prepTime": "15 Min",
+  "chapter": "Grundrezepte",
+  "subchapter": "Cremes & Frostings",
+  "keywords": [
+   "Creme",
+   "Quark",
+   "Mascarpone",
+   "Orange",
+   "Tortenfüllung"
+  ],
+  "source": "Eigene Kreation von Nitai (ca. 2018), 2026 rekonstruiert; angelehnt an einen Vorschlag von ChatGPT, mit Orange statt Zitrone",
+  "ingredients": [
+   {
+    "amount": "500",
+    "unit": "g",
+    "name": "Halbfettquark",
+    "note": "kalt"
+   },
+   {
+    "amount": "250",
+    "unit": "g",
+    "name": "Mascarpone",
+    "note": "kalt"
+   },
+   {
+    "amount": "60",
+    "unit": "g",
+    "name": "Puderzucker",
+    "note": ""
+   },
+   {
+    "amount": "8",
+    "unit": "g",
+    "name": "Vanillezucker",
+    "note": "1 Päckchen"
+   },
+   {
+    "amount": "2",
+    "unit": "",
+    "name": "Bio-Orange",
+    "note": "nur der Abrieb"
+   },
+   {
+    "amount": "200",
+    "unit": "ml",
+    "name": "Vollrahm",
+    "note": "kalt"
+   }
+  ],
+  "steps": [
+   "Quark, Mascarpone, Puderzucker, Vanillezucker und Orangenabrieb mit dem Schwingbesen glatt rühren.",
+   "Den Rahm in einer zweiten Schüssel steif schlagen.",
+   "Den Rahm in zwei Portionen vorsichtig unter die Quarkmasse heben."
+  ],
+  "stepTips": {
+   "1": "Nur kurz rühren: Mascarpone wird bei langem Rühren weich und die Creme flüssig.\nIst der Quark sehr nass, ihn vorher 30 Minuten in einem Sieb abtropfen lassen."
+  },
+  "tips": "Fest genug, um im Kühlschrank einen Guss zu tragen."
+ },
+ "klarer-orangenguss": {
+  "createdAt": "2026-11-28T21:30:00.000Z",
+  "updatedAt": "2026-11-28T21:30:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "Klarer Orangenguss mit Agar",
+  "intro": "",
+  "servings": 1,
+  "yieldUnit": "Springform (26 cm)",
+  "prepTime": "10 Min",
+  "restTime": "1 Std",
+  "chapter": "Grundrezepte",
+  "subchapter": "Cremes & Frostings",
+  "keywords": [
+   "Guss",
+   "Tortenguss",
+   "Agar-Agar",
+   "Orange"
+  ],
+  "source": "Eigene Kreation von Nitai (ca. 2018), 2026 rekonstruiert",
+  "ingredients": [
+   {
+    "amount": "250",
+    "unit": "ml",
+    "name": "Orangensaft",
+    "note": "frisch gepresst, durch ein feines Sieb gegossen"
+   },
+   {
+    "amount": "30",
+    "unit": "g",
+    "name": "Zucker",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Agar-Agar",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Orangensaft, Zucker und Agar-Agar in einem kleinen Topf kalt verrühren.",
+   "Unter Rühren aufkochen und 2 Minuten leicht köcheln lassen.",
+   "5 Minuten abkühlen lassen. Der Guss soll nicht mehr kochend heiss, aber noch ganz flüssig sein.",
+   "Über die Rückseite eines Löffels gleichmässig auf die gekühlte Torte giessen.",
+   "1 Stunde im Kühlschrank fest werden lassen."
+  ],
+  "stepTips": {
+   "1": "Agar-Agar immer kalt einrühren, in heisser Flüssigkeit klumpt es.",
+   "2": "Agar-Agar bindet erst, wenn es aufgekocht wurde und 2 Minuten köchelt.",
+   "3": "Nicht zu lange warten: Agar-Agar wird schon bei etwa 40 °C fest.",
+   "4": "Durch das Sieben bleibt der Guss klar."
+  },
+  "tips": ""
+ },
+ "orangen-rotkaeppchenkuchen": {
+  "createdAt": "2026-11-28T21:30:00.000Z",
+  "updatedAt": "2026-11-28T21:30:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "Orangen-Rotkäppchenkuchen",
+  "intro": "Meine eigene Kreation: ein Rotkäppchenkuchen mit Orangen statt Kirschen. Entstanden, um möglichst viele Orangen von meinem adoptierten Orangenbaum zu verwenden.",
+  "servings": 12,
+  "yieldUnit": "Stück",
+  "prepTime": "1 Std 15 Min",
+  "cookTime": "50 Min",
+  "restTime": "6 Std 30 Min",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Kuchen & Torten",
+  "keywords": [
+   "Kuchen",
+   "Torte",
+   "Rotkäppchenkuchen",
+   "Orange",
+   "Agar-Agar",
+   "Ohne Ei"
+  ],
+  "source": "Eigene Kreation von Nitai (ca. 2018), 2026 rekonstruiert",
+  "ingredients": [
+   {
+    "amount": "1",
+    "unit": "Portion",
+    "name": "Orangenkuchen ohne Ei",
+    "note": "mit Orangenscheiben gebacken",
+    "recipeId": "orangenkuchen-ohne-ei"
+   },
+   {
+    "amount": "1",
+    "unit": "Portion",
+    "name": "Cremige Orangenschicht",
+    "note": "",
+    "recipeId": "cremige-orangenschicht"
+   },
+   {
+    "amount": "1",
+    "unit": "Portion",
+    "name": "Quark-Mascarpone-Creme",
+    "note": "",
+    "recipeId": "quark-mascarpone-creme-orange"
+   },
+   {
+    "amount": "1",
+    "unit": "Portion",
+    "name": "Orangenguss",
+    "note": "klar, mit Agar",
+    "recipeId": "klarer-orangenguss"
+   }
+  ],
+  "steps": [
+   "## Boden",
+   "Den Orangenkuchen ohne Ei backen und in der Form vollständig auskühlen lassen.",
+   "Den Springformrand lösen, sauber machen und wieder um den Kuchen schliessen, oder einen Tortenring mit Tortenrandfolie verwenden.",
+   "## Orangenschicht",
+   "Die Cremige Orangenschicht zubereiten und noch warm gleichmässig auf den Orangenscheiben verstreichen.",
+   "30 Minuten kühlen, bis die Oberfläche fest ist.",
+   "## Creme",
+   "Die Quark-Mascarpone-Creme zubereiten, auf der Orangenschicht verteilen und glatt streichen.",
+   "Mindestens 3 Stunden kühlen.",
+   "## Guss",
+   "Den Orangenguss zubereiten und über die Rückseite eines Löffels auf die kalte Creme giessen.",
+   "Mindestens 1 Stunde kühlen.",
+   "## Servieren",
+   "Mit einem Messer am Rand entlangfahren und den Ring abnehmen. Mit einem in heisses Wasser getauchten Messer schneiden."
+  ],
+  "stepTips": {
+   "2": "Tortenrandfolie gibt einen sauberen Rand und lässt sich leicht lösen.\nDer Rand muss etwa 7 cm hoch sein.",
+   "6": "Die Creme muss gut durchgekühlt sein, sonst sinkt der Guss ein.",
+   "10": "Gut gekühlt servieren."
+  },
+  "tips": "Orangen: Für den ganzen Kuchen brauchst du etwa 13 Orangen, davon 5 Bio-Orangen für den Abrieb. Zuerst abreiben, dann dieselben Orangen auspressen.\n\nAufbau von unten nach oben: Orangenkuchen mit mitgebackenen Orangenscheiben, cremige Orangenschicht, Quark-Mascarpone-Creme, klarer Orangenguss.\n\nAufbewahrung: Im Kühlschrank 2 Tage."
  }
 }
