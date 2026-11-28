@@ -665,6 +665,8 @@ details.bulk summary { color: var(--gold); }
 .rhead .eb { font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); font-weight: 800; }
 .rhead h1 { margin: 0; }
 .rhead .lede { margin: 0; color: var(--ink2); max-width: 62ch; }
+.rhead a.lede-empty { align-self: flex-start; display: inline-block; padding: 8px 14px; border: 1px dashed var(--line); border-color: color-mix(in srgb, currentColor 35%, transparent); border-radius: 12px; color: var(--ink3); font-style: italic; text-decoration: none; max-width: 62ch; }
+.rhead a.lede-empty::before { content: "＋ "; font-style: normal; }
 .rhead .tags { color: var(--ink2); }
 .rhead .status-row .muted { color: var(--ink2); }
 .rhead a { color: var(--gold2); }
@@ -1353,7 +1355,7 @@ function ingText(i) { const o = origText(i.orig); return [i.amount, i.unit].filt
 function diff(a, b) {
   const out = [];
   // Nur Rezeptinhalt zählt für den Verlauf; Themen und Quelle sind Formalien und erscheinen dort nicht.
-  const simple = [["title", "Titel"], ["intro", "Beschreibung"], ["servings", "Menge"], ["yieldUnit", "Einheit der Menge"], ["prepTime", "Vorbereitung"], ["restTime", "Ruhezeit"], ["cookTime", "Koch-/Backzeit"], ["time", "Gesamtzeit"], ["tips", "Tipps & Notizen"]];
+  const simple = [["title", "Titel"], ["intro", "Kurzbeschrieb"], ["servings", "Menge"], ["yieldUnit", "Einheit der Menge"], ["prepTime", "Vorbereitung"], ["restTime", "Ruhezeit"], ["cookTime", "Koch-/Backzeit"], ["time", "Gesamtzeit"], ["tips", "Tipps & Notizen"]];
   for (const [k, label] of simple) if (String(a[k] ?? "") !== String(b[k] ?? "")) out.push({ kind: "chg", label, from: a[k], to: b[k] });
   const key = i => i.heading != null ? "#" + i.heading.toLowerCase().trim() : (i.name || "").toLowerCase().trim();
   const am = new Map(a.ingredients.map(i => [key(i), i])), bm = new Map(b.ingredients.map(i => [key(i), i]));
@@ -2088,7 +2090,7 @@ function renderDetail(id) {
       <header class="rhead">
         <div class="status-row">${statusPill(r)}${parent ? `<span class="pill var">Variante</span><span class="muted">von <a href="#r-${esc(parent.id)}">${esc(parent.title)}</a></span>` : ""}${milk ? `<span class="pill var">Satz-Rezept</span><span class="muted">aus dem Satz von <a href="#r-${esc(milk.id)}">${esc(milk.title)}</a></span>` : ""}</div>
         <h1>${esc(r.title || "Ohne Titel")}</h1>
-        ${r.intro ? `<p class="lede">${esc(r.intro)}</p>` : ""}
+        ${r.intro ? `<p class="lede">${esc(r.intro)}</p>` : `<a class="lede-empty" href="#edit-${esc(r.id)}" onclick="window.__focusIntro=1">Kurzbeschrieb ergänzen</a>`}
         ${(r.topics || []).length ? `<div class="tags">${tagsHtml(r.topics)}</div>` : ""}
       </header>
       <section class="info">
@@ -2180,7 +2182,7 @@ function renderEditor(r, key) {
       ${r.mode === "variant" ? `<div class="callout"><p>Die Variante übernimmt alles aus <b>${esc(src.title)}</b>. Ändere, was anders ist, und beschreib den Unterschied unten. Beide Rezepte erscheinen danach gegenseitig unter „Verwandte Rezepte“.</p></div>` : ""}
       ${isConfirmedEdit ? `<div class="callout"><p>Dieses Rezept ist bestätigt. Deine Änderung wird im Verlauf gespeichert, damit ihr später seht, was sich wann geändert hat.</p></div>` : ""}
       <div class="field"><label for="f-title">Titel</label><input id="f-title" value="${esc(d.title)}" required></div>
-      <div class="field"><label for="f-intro">Kurzbeschreibung</label><input id="f-intro" value="${esc(d.intro)}" placeholder="Ein Satz, wofür das Rezept gut ist"></div>
+      <div class="field"><label for="f-intro">Kurzbeschrieb</label><textarea id="f-intro" rows="3" placeholder="Kurze Beschreibung des Gerichts (leer lassen, wenn es noch keine gibt)">${esc(d.intro)}</textarea></div>
       <div class="row2">
         <div class="field"><label for="f-servings">Ergibt (Anzahl)</label><input id="f-servings" type="number" min="0" step="1" value="${d.servings || ""}" placeholder="4"></div>
         <div class="field"><label for="f-yield">Einheit</label><input id="f-yield" value="${esc(d.yieldUnit)}" placeholder="Portionen, Stück, Liter …"></div>
@@ -2235,6 +2237,7 @@ function renderEditor(r, key) {
       <div class="form-actions"><button type="submit" class="btn primary" id="save">${r.mode === "edit" ? "Änderungen speichern" : "Rezept speichern"}</button><a class="btn" href="${src ? `#r-${esc(src.id)}` : "#"}">Abbrechen</a></div>
     </form>
     <datalist id="units">${UNITS.map(u => `<option value="${u}">`).join("")}</datalist>`;
+  if (window.__focusIntro) { window.__focusIntro = 0; const f = document.getElementById("f-intro"); if (f) { f.scrollIntoView({ block: "center" }); f.focus(); } }
 }
 function parseIngLine(line) {
   const t = line.trim();
