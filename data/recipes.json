@@ -3096,5 +3096,156 @@
    "12": "Ohne Mondkuchenform: Jeden gefüllten Mooncake zu einer grossen runden Scheibe formen. Mit dem Messerrücken rundherum am Rand im Abstand von 2,5 cm Rillen eindrücken, wie bei einem Kuchenrand.",
    "17": "Im Buch wird mit einem verquirlten Eigelb bestrichen, hier steht stattdessen die Streiche ohne Ei."
   }
+ },
+ "orangen-vanille-wackelpudding": {
+  "createdAt": "2026-11-28T17:20:00.000Z",
+  "updatedAt": "2026-11-28T17:20:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "title": "Orangen-Vanille-Wackelpudding",
+  "intro": "Elegantes Dessert zum Stürzen: zarte Vanille-Tonka-Milch trifft auf fruchtige Orange. Nach dem Stürzen liegt die Orange unten und die Vanille oben.",
+  "servings": 5,
+  "yieldUnit": "Portionen",
+  "prepTime": "25 Min",
+  "restTime": "3 Std 30 Min",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Puddings",
+  "topics": [],
+  "keywords": [
+   "Dessert",
+   "Pudding",
+   "Wackelpudding",
+   "Agar-Agar",
+   "Tonkabohne",
+   "Orange"
+  ],
+  "source": "Rezeptbild «Orangen-Vanille Wackelpudding» (von Nitai), Agar-Menge angepasst",
+  "ingredients": [
+   {
+    "heading": "Vanille-Tonka-Schicht"
+   },
+   {
+    "amount": "200",
+    "unit": "ml",
+    "name": "Milch",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Vanillepulver",
+    "note": "bei sehr intensivem Pulver ¼ TL"
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Vanilleextrakt",
+    "note": ""
+   },
+   {
+    "amount": "1",
+    "unit": "EL",
+    "name": "Zucker",
+    "note": ""
+   },
+   {
+    "amount": "1",
+    "unit": "kleine Prise",
+    "name": "Salz",
+    "note": "fein"
+   },
+   {
+    "amount": "6",
+    "unit": "Reibzüge",
+    "name": "Tonkabohne",
+    "note": "fein gerieben"
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Agar-Agar",
+    "note": "Original: 1 TL (wurde zu fest)"
+   },
+   {
+    "heading": "Orangen-Schicht"
+   },
+   {
+    "amount": "500",
+    "unit": "ml",
+    "name": "Orangensaft",
+    "note": ""
+   },
+   {
+    "amount": "1",
+    "unit": "",
+    "name": "Bio-Orange",
+    "note": "nur der Abrieb"
+   },
+   {
+    "amount": "2",
+    "unit": "TL",
+    "name": "Zitronensaft",
+    "note": "nach Wunsch"
+   },
+   {
+    "amount": "1",
+    "unit": "EL",
+    "name": "Zucker",
+    "note": "nach Wunsch"
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Agar-Agar",
+    "note": "Original: 1 TL + ½ TL + ¼ TL (1¾ TL, wurde zu fest)"
+   },
+   {
+    "heading": "Zum Garnieren"
+   },
+   {
+    "amount": "",
+    "unit": "",
+    "name": "Bio-Orange",
+    "note": "Schale, frisch gerieben"
+   },
+   {
+    "amount": "",
+    "unit": "",
+    "name": "Tonkabohne",
+    "note": "frisch gerieben"
+   },
+   {
+    "amount": "5",
+    "unit": "",
+    "name": "Minzblätter",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "## Vanille-Tonka-Schicht",
+   "Milch, Vanillepulver, Vanilleextrakt, Zucker, Salz, Tonkabohne und Agar-Agar in einem kleinen Topf kalt verrühren.",
+   "Unter Rühren aufkochen und 2 Minuten leicht köcheln lassen.",
+   "Gleichmässig auf 5 Förmchen verteilen (je 40 ml, etwa ⅓ der Höhe).",
+   "30 Minuten kühlen, bis die Oberfläche fest ist.",
+   "## Orangen-Schicht",
+   "Orangensaft, Orangenabrieb, Zitronensaft, Zucker und Agar-Agar in einem Topf kalt verrühren.",
+   "Unter Rühren aufkochen und 2 Minuten leicht köcheln lassen.",
+   "10 Minuten abkühlen lassen. Die Flüssigkeit soll nicht mehr kochend heiss, aber noch vollständig flüssig sein.",
+   "Vorsichtig über die Vanilleschicht giessen (je 100 ml), am besten über die Rückseite eines Löffels.",
+   "Mindestens 3 Stunden im Kühlschrank vollständig fest werden lassen.",
+   "## Stürzen und servieren",
+   "Mit einem Messer vorsichtig am Rand entlangfahren.",
+   "Die Förmchen 8 Sekunden in warmes Wasser tauchen.",
+   "Einen Teller darauflegen, schnell umdrehen und leicht schütteln. Der Pudding sollte mit einem satten «Plopp» herausgleiten.",
+   "Mit frisch geriebener Orangenschale, etwas Tonkabohne und einem Minzblatt garnieren und gut gekühlt servieren."
+  ],
+  "stepTips": {
+   "1": "Agar-Agar immer kalt einrühren, in heisser Flüssigkeit klumpt es.",
+   "2": "Agar-Agar bindet erst, wenn es aufgekocht wurde und 1–2 Minuten köchelt.\nNicht zu viel Agar-Agar nehmen, sonst wird es zu fest und gummiartig.",
+   "4": "Wichtig: Die erste Schicht muss fest sein, bevor die Orangenschicht darauf kommt.\nMit der kleineren Agar-Menge bleibt die Schicht weich: Sie ist bereit, wenn die Oberfläche beim leichten Antippen nicht mehr am Finger klebt.",
+   "8": "Profi-Indikator: Beim Umrühren mit dem Löffel wird die Flüssigkeit minimal «sirupartiger», ist aber noch komplett glatt und flüssig. Dann ist der perfekte Zeitpunkt zum Giessen.\nNicht zu heiss eingiessen, sonst schmilzt die untere Schicht an.\nNicht zu kalt eingiessen, sonst verbinden sich die Schichten nicht.",
+   "14": "Nach dem Stürzen liegt die Orange unten und die Vanille oben."
+  },
+  "tips": "Agar-Agar angepasst (28.11.): Mit dem Originalrezept (Vanille 1 TL, Orange 1¾ TL) waren beide Schichten sehr formstabil. Ziel: Vanille fast mousseartig, Orange knapp fest. Deshalb jetzt Vanille ¼ TL und Orange 1 TL. Diese Mengen sind noch ungetestet.\n\nNachjustieren: Bleibt die Vanille zu flüssig, ¼ TL + ⅛ TL nehmen. Ist die Orange zu weich zum Stürzen, 1 TL + ¼ TL nehmen. Agar-Pulver ist je nach Marke unterschiedlich stark.\n\nWarum Tonkabohne: Sie bringt eine warme, leicht mandelige Note, die wunderbar mit Vanille und Orange harmoniert.\n\nAufbewahrung: Im Kühlschrank abgedeckt 3 Tage haltbar.\n\nDie Agar-Mengen im Bild sind US-Teelöffel (tsp), sie entsprechen 1:1 dem TL."
  }
 }

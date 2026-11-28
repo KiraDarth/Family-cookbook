@@ -700,6 +700,71 @@
    ],
    "vorrat": false,
    "einkaufen": true
+  },
+  {
+   "name": "Vanillepulver",
+   "oberbegriff": "Aromen",
+   "schreibweisen": [
+    "Vanillepulver"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Agar-Agar",
+   "oberbegriff": "Bindemittel",
+   "schreibweisen": [
+    "Agar-Agar"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Orangensaft",
+   "oberbegriff": "Obst",
+   "schreibweisen": [
+    "Orangensaft"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Orange",
+   "oberbegriff": "Obst",
+   "schreibweisen": [
+    "Bio-Orange",
+    "Orange"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Zitronensaft",
+   "oberbegriff": "Obst",
+   "schreibweisen": [
+    "Zitronensaft"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Tonkabohne",
+   "oberbegriff": "Gewürze & Kräuter",
+   "schreibweisen": [
+    "Tonkabohne"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Minze",
+   "oberbegriff": "Gewürze & Kräuter",
+   "schreibweisen": [
+    "Minzblätter",
+    "Minze"
+   ],
+   "vorrat": false,
+   "einkaufen": true
   }
  ],
  "regeln": [
