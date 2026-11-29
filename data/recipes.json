@@ -3825,5 +3825,148 @@
    "4": "Der Maissirup lässt die Cookies schön breitlaufen und sorgt für die hübschen Risse."
   },
   "tips": "Am schönsten sehen die Cookies am Backtag aus, schmecken aber auch am nächsten Tag noch genauso gut.\n\nSchwarzer Kakao gibt den stärksten Kontrast zum Puderzucker. Normales Kakaopulver geht auch."
+ },
+ "city-girl-snickerdoodles": {
+  "createdAt": "2026-11-29T20:30:00.000Z",
+  "updatedAt": "2026-11-29T20:30:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "City Girl Snickerdoodles",
+  "intro": "Dünne, knusprige, buttrige Cookies im Zimtzucker. Pur fast perfekt, wer mag, serviert sie mit etwas Vanilleglace. Der grobe Dekorzucker lässt sie ein bisschen extra glitzern.",
+  "servings": 24,
+  "yieldUnit": "Stück",
+  "prepTime": "20 Min",
+  "restTime": "30 Min",
+  "cookTime": "12 Min",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Cookies",
+  "keywords": [
+   "Gebäck",
+   "Cookies",
+   "Snickerdoodles",
+   "Zimt"
+  ],
+  "photo": "images/city-girl-snickerdoodles.jpg",
+  "source": "Vegan Cookies Invade Your Cookie Jar (Isa Chandra Moskowitz & Terry Hope Romero), «City Girl Snickerdoodles», Kapitel «Drop Cookies»",
+  "ingredients": [
+   {
+    "heading": "Teig"
+   },
+   {
+    "amount": "225",
+    "unit": "g",
+    "name": "Margarine",
+    "note": "weich",
+    "orig": {
+     "amount": "1",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "250",
+    "unit": "g",
+    "name": "Zucker",
+    "note": "",
+    "orig": {
+     "amount": "1¼",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "2",
+    "unit": "EL",
+    "name": "Pflanzenmilch",
+    "note": ""
+   },
+   {
+    "amount": "1½",
+    "unit": "TL",
+    "name": "Vanilleextrakt",
+    "note": ""
+   },
+   {
+    "amount": "210",
+    "unit": "g",
+    "name": "Weissmehl",
+    "note": "",
+    "orig": {
+     "amount": "1⅔",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "30",
+    "unit": "g",
+    "name": "Maisstärke",
+    "note": "",
+    "orig": {
+     "amount": "¼",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Weinstein",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Natron",
+    "note": ""
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Salz",
+    "note": ""
+   },
+   {
+    "heading": "Zimtzucker zum Wälzen"
+   },
+   {
+    "amount": "65",
+    "unit": "g",
+    "name": "Zucker",
+    "note": "",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "2",
+    "unit": "EL",
+    "name": "grober Dekorzucker",
+    "note": "weiss, oder anderer grobkörniger Zucker"
+   },
+   {
+    "amount": "1¼",
+    "unit": "TL",
+    "name": "Zimt",
+    "note": "gemahlen"
+   },
+   {
+    "amount": "1",
+    "unit": "Prise",
+    "name": "Muskatnuss",
+    "note": "gemahlen"
+   }
+  ],
+  "steps": [
+   "## Teig",
+   "In einer grossen Schüssel Margarine und Zucker etwa 3 Minuten hell und cremig schlagen, dabei den Teig bei Bedarf vom Schüsselrand streichen. Pflanzenmilch und Vanille dazugeben und unterrühren.",
+   "Mehl, Maisstärke, Weinstein, Natron und Salz dazusieben und etwa 4 Minuten rühren, bis ein weicher, luftiger Teig entsteht.",
+   "Den Teig 30 Minuten kühlen. Oder zugedeckt über Nacht in den Kühlschrank stellen.",
+   "## Zimtzucker",
+   "Ofen auf 175 °C vorheizen. Zwei Bleche mit Backpapier belegen. In einer kleinen, flachen Schüssel Zucker, Dekorzucker, Zimt und Muskatnuss mischen.",
+   "## Formen und backen",
+   "Je 1 EL Teig abstechen, in den Zimtzucker fallen lassen und vorsichtig zu einer Kugel rollen. Die Kugeln mit etwa 7,5 cm Abstand auf die Bleche setzen. Jede Kugel oben mit etwas Zimtzucker bestreuen.",
+   "12 Minuten backen. Die Cookies gehen auf und fallen nach dem Backen wieder zusammen.",
+   "5 Minuten auf dem Blech abkühlen lassen, dann auf ein Gitter setzen und auskühlen lassen. Locker zugedeckt aufbewahren."
+  ],
+  "tips": ""
  }
 }
