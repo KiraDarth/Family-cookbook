@@ -3968,5 +3968,396 @@
    "5 Minuten auf dem Blech abkühlen lassen, dann auf ein Gitter setzen und auskühlen lassen. Locker zugedeckt aufbewahren."
   ],
   "tips": ""
+ },
+ "cowboy-cookies": {
+  "createdAt": "2026-11-29T20:30:00.000Z",
+  "updatedAt": "2026-11-29T20:30:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "Cowboy Cookies",
+  "intro": "Grosse, sättigende Hafer-Cookies mit braunem Zucker, vollgepackt mit Nüssen, Kokos und vor allem Schokolade. Schokoladenstücke passen besonders gut, wenn du sie findest.",
+  "servings": 24,
+  "yieldUnit": "Stück",
+  "prepTime": "25 Min",
+  "cookTime": "16 Min",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Cookies",
+  "keywords": [
+   "Gebäck",
+   "Cookies",
+   "Hafer-Cookies",
+   "Schokolade",
+   "Pekannüsse",
+   "Kokos"
+  ],
+  "photo": "images/cowboy-cookies.jpg",
+  "source": "Vegan Cookies Invade Your Cookie Jar (Isa Chandra Moskowitz & Terry Hope Romero), «Cowboy Cookies», Kapitel «Drop Cookies»",
+  "ingredients": [
+   {
+    "heading": "Trockene Zutaten"
+   },
+   {
+    "amount": "180",
+    "unit": "g",
+    "name": "zarte Haferflocken",
+    "note": "",
+    "orig": {
+     "amount": "2",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "250",
+    "unit": "g",
+    "name": "Weissmehl",
+    "note": "",
+    "orig": {
+     "amount": "2",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Natron",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Backpulver",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Salz",
+    "note": ""
+   },
+   {
+    "heading": "Nasse Zutaten"
+   },
+   {
+    "amount": "160",
+    "unit": "ml",
+    "name": "Rapsöl",
+    "note": "oder Erdnussöl",
+    "orig": {
+     "amount": "⅔",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "135",
+    "unit": "g",
+    "name": "Zucker",
+    "note": "",
+    "orig": {
+     "amount": "⅔",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "165",
+    "unit": "g",
+    "name": "dunkelbrauner Zucker",
+    "note": "",
+    "orig": {
+     "amount": "¾",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "120",
+    "unit": "ml",
+    "name": "Pflanzenmilch",
+    "note": "",
+    "orig": {
+     "amount": "½",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "1",
+    "unit": "EL",
+    "name": "gemahlene Leinsamen",
+    "note": ""
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Vanilleextrakt",
+    "note": ""
+   },
+   {
+    "heading": "Zum Unterheben"
+   },
+   {
+    "amount": "80",
+    "unit": "g",
+    "name": "Kokosraspeln",
+    "note": "",
+    "orig": {
+     "amount": "1",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "190",
+    "unit": "g",
+    "name": "Schokoladenstücke",
+    "note": "halbbitter, oder Schokoladenchips",
+    "orig": {
+     "amount": "1 Cup + 1",
+     "unit": "EL"
+    }
+   },
+   {
+    "amount": "110",
+    "unit": "g",
+    "name": "Pekannüsse",
+    "note": "geröstet, gehackt",
+    "orig": {
+     "amount": "1",
+     "unit": "Cup"
+    }
+   },
+   {
+    "heading": "Zum Verzieren"
+   },
+   {
+    "amount": "var.",
+    "unit": "",
+    "name": "Pekannüsse",
+    "note": "zum Verzieren"
+   },
+   {
+    "amount": "var.",
+    "unit": "",
+    "name": "Schokoladenstücke",
+    "note": "oder Schokoladenchips, zum Verzieren"
+   }
+  ],
+  "steps": [
+   "## Vorbereiten",
+   "Ofen auf 175 °C vorheizen. Zwei Bleche mit Backpapier belegen.",
+   "## Trockene Zutaten",
+   "In einer mittelgrossen Schüssel Haferflocken, Mehl, Natron, Backpulver und Salz mischen. Beiseitestellen.",
+   "## Nasse Zutaten und Teig",
+   "In einer grossen Schüssel Öl, Zucker, braunen Zucker, Pflanzenmilch, Leinsamen und Vanille verrühren. Die Hälfte der Mehlmischung unterheben, bis sie feucht ist, dann den Rest unterheben.",
+   "Kurz bevor alles ganz vermischt ist, Kokosraspeln, Schokoladenstücke und Pekannüsse unterheben.",
+   "## Formen und backen",
+   "Pro Cookie ¼ Cup Teig (60 ml) auf die Bleche geben, etwa so gross wie ein Golfball. Der Teig ist klebrig und dick. Etwa 5 cm Abstand lassen.",
+   "Jedes Cookie mit angefeuchteten Fingern oder dem angefeuchteten Boden eines Messbechers leicht flach drücken, dabei für jedes Cookie neu ins Wasser tauchen. Oben mit Pekannüssen und Schokolade verzieren.",
+   "16 Minuten backen, bis die Ränder zu bräunen beginnen.",
+   "5 Minuten auf dem Blech ruhen lassen, dann auf einem Gitter auskühlen lassen. Locker zugedeckt aufbewahren. Ideal für die Keksdose."
+  ],
+  "stepTips": {
+   "1": "Nüsse rösten im vorheizenden Ofen: Die Pekannüsse auf einem Blech verteilen und 5 Minuten nach dem Einschalten in den Ofen schieben.\nNach 6 Minuten prüfen, höchstens 10 Minuten rösten. Gut beobachten: Sie sollen duften und kaum gebräunt sein.\nAuskühlen lassen und erst dann hacken oder in kleinere Stücke brechen."
+  },
+  "tips": ""
+ },
+ "cowgirl-cookies": {
+  "createdAt": "2026-11-29T20:30:00.000Z",
+  "updatedAt": "2026-11-29T20:30:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "Cowgirl Cookies",
+  "intro": "",
+  "parentId": "cowboy-cookies",
+  "variantNote": "Ohne Kokos und Pekannüsse, dafür mit Zimt, Nelken, Cranberries und Walnüssen.",
+  "servings": 24,
+  "yieldUnit": "Stück",
+  "prepTime": "25 Min",
+  "cookTime": "16 Min",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Cookies",
+  "keywords": [
+   "Gebäck",
+   "Cookies",
+   "Hafer-Cookies",
+   "Schokolade",
+   "Walnüsse",
+   "Cranberries"
+  ],
+  "source": "Vegan Cookies Invade Your Cookie Jar (Isa Chandra Moskowitz & Terry Hope Romero), «Cowboy Cookies», Kapitel «Drop Cookies», Variante «Cowgirl Cookies»",
+  "ingredients": [
+   {
+    "heading": "Trockene Zutaten"
+   },
+   {
+    "amount": "180",
+    "unit": "g",
+    "name": "zarte Haferflocken",
+    "note": "",
+    "orig": {
+     "amount": "2",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "250",
+    "unit": "g",
+    "name": "Weissmehl",
+    "note": "",
+    "orig": {
+     "amount": "2",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Natron",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Backpulver",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Salz",
+    "note": ""
+   },
+   {
+    "amount": "1½",
+    "unit": "TL",
+    "name": "Zimt",
+    "note": "gemahlen"
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Gewürznelken",
+    "note": "gemahlen"
+   },
+   {
+    "heading": "Nasse Zutaten"
+   },
+   {
+    "amount": "160",
+    "unit": "ml",
+    "name": "Rapsöl",
+    "note": "oder Erdnussöl",
+    "orig": {
+     "amount": "⅔",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "135",
+    "unit": "g",
+    "name": "Zucker",
+    "note": "",
+    "orig": {
+     "amount": "⅔",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "165",
+    "unit": "g",
+    "name": "dunkelbrauner Zucker",
+    "note": "",
+    "orig": {
+     "amount": "¾",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "120",
+    "unit": "ml",
+    "name": "Pflanzenmilch",
+    "note": "",
+    "orig": {
+     "amount": "½",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "1",
+    "unit": "EL",
+    "name": "gemahlene Leinsamen",
+    "note": ""
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Vanilleextrakt",
+    "note": ""
+   },
+   {
+    "heading": "Zum Unterheben"
+   },
+   {
+    "amount": "120",
+    "unit": "g",
+    "name": "getrocknete Cranberries",
+    "note": "",
+    "orig": {
+     "amount": "1",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "120",
+    "unit": "g",
+    "name": "Walnüsse",
+    "note": "geröstet, in Stücken",
+    "orig": {
+     "amount": "1",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "190",
+    "unit": "g",
+    "name": "Schokoladenstücke",
+    "note": "halbbitter, oder Schokoladenchips oder weisse Schokoladenchips",
+    "orig": {
+     "amount": "1 Cup + 1",
+     "unit": "EL"
+    }
+   },
+   {
+    "heading": "Zum Verzieren"
+   },
+   {
+    "amount": "var.",
+    "unit": "",
+    "name": "Walnüsse",
+    "note": "zum Verzieren"
+   },
+   {
+    "amount": "var.",
+    "unit": "",
+    "name": "Schokoladenstücke",
+    "note": "oder Schokoladenchips, zum Verzieren"
+   }
+  ],
+  "steps": [
+   "## Vorbereiten",
+   "Ofen auf 175 °C vorheizen. Zwei Bleche mit Backpapier belegen.",
+   "## Trockene Zutaten",
+   "In einer mittelgrossen Schüssel Haferflocken, Mehl, Natron, Backpulver und Salz mischen, Zimt und Nelken dazusieben. Beiseitestellen.",
+   "## Nasse Zutaten und Teig",
+   "In einer grossen Schüssel Öl, Zucker, braunen Zucker, Pflanzenmilch, Leinsamen und Vanille verrühren. Die Hälfte der Mehlmischung unterheben, bis sie feucht ist, dann den Rest unterheben.",
+   "Zum Schluss Cranberries, Walnüsse und Schokoladenstücke unterrühren.",
+   "## Formen und backen",
+   "Pro Cookie ¼ Cup Teig (60 ml) auf die Bleche geben, etwa so gross wie ein Golfball. Der Teig ist klebrig und dick. Etwa 5 cm Abstand lassen.",
+   "Jedes Cookie mit angefeuchteten Fingern oder dem angefeuchteten Boden eines Messbechers leicht flach drücken, dabei für jedes Cookie neu ins Wasser tauchen. Oben mit Walnüssen und Schokolade verzieren.",
+   "16 Minuten backen, bis die Ränder zu bräunen beginnen.",
+   "5 Minuten auf dem Blech ruhen lassen, dann auf einem Gitter auskühlen lassen. Locker zugedeckt aufbewahren. Ideal für die Keksdose."
+  ],
+  "stepTips": {
+   "1": "Nüsse rösten im vorheizenden Ofen: Die Walnüsse auf einem Blech verteilen und 5 Minuten nach dem Einschalten in den Ofen schieben.\nNach 6 Minuten prüfen, höchstens 10 Minuten rösten. Gut beobachten: Sie sollen duften und kaum gebräunt sein.\nAuskühlen lassen und erst dann in kleinere Stücke brechen."
+  },
+  "tips": ""
  }
 }
