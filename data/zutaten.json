@@ -122,7 +122,8 @@
    "name": "Haferflocken",
    "oberbegriff": "Getreide",
    "schreibweisen": [
-    "Haferflocken"
+    "Haferflocken",
+    "zarte Haferflocken"
    ],
    "vorrat": true,
    "einkaufen": true
@@ -886,6 +887,78 @@
    ],
    "vorrat": false,
    "einkaufen": true
+  },
+  {
+   "name": "Erdnussöl",
+   "oberbegriff": "Öl",
+   "schreibweisen": [
+    "Erdnussöl"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Dunkelbrauner Zucker",
+   "oberbegriff": "Zucker",
+   "schreibweisen": [
+    "dunkelbrauner Zucker"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Pekannüsse",
+   "oberbegriff": "Nüsse",
+   "schreibweisen": [
+    "Pekannüsse"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Walnüsse",
+   "oberbegriff": "Nüsse",
+   "schreibweisen": [
+    "Walnüsse"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Getrocknete Cranberries",
+   "oberbegriff": "Trockenfrüchte",
+   "schreibweisen": [
+    "getrocknete Cranberries"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Gewürznelken",
+   "oberbegriff": "Gewürze & Kräuter",
+   "schreibweisen": [
+    "Gewürznelken"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Schokoladenstücke",
+   "oberbegriff": "Schokolade",
+   "schreibweisen": [
+    "Schokoladenstücke"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Weisse Schokoladenchips",
+   "oberbegriff": "Schokolade",
+   "schreibweisen": [
+    "weisse Schokoladenchips"
+   ],
+   "vorrat": false,
+   "einkaufen": true
   }
  ],
  "regeln": [
@@ -1040,6 +1113,35 @@
    "schreibweise": "schwarzer Kakao",
    "alt": [
     "Kakaopulver (ungesüsst)"
+   ]
+  },
+  {
+   "rezept": "cowboy-cookies",
+   "schreibweise": "Rapsöl",
+   "alt": [
+    "Erdnussöl"
+   ]
+  },
+  {
+   "rezept": "cowboy-cookies",
+   "schreibweise": "Schokoladenstücke",
+   "alt": [
+    "Schokoladenchips"
+   ]
+  },
+  {
+   "rezept": "cowgirl-cookies",
+   "schreibweise": "Rapsöl",
+   "alt": [
+    "Erdnussöl"
+   ]
+  },
+  {
+   "rezept": "cowgirl-cookies",
+   "schreibweise": "Schokoladenstücke",
+   "alt": [
+    "Schokoladenchips",
+    "Weisse Schokoladenchips"
    ]
   }
  ],
