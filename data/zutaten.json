@@ -819,6 +819,43 @@
    "auchUnter": [
     "Aromen"
    ]
+  },
+  {
+   "name": "Dunkler Maissirup",
+   "oberbegriff": "Sirup",
+   "schreibweisen": [
+    "dunkler Maissirup",
+    "Dark Corn Syrup"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Leinsamen (gemahlen)",
+   "oberbegriff": "Samen",
+   "schreibweisen": [
+    "gemahlene Leinsamen"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Schokoladenchips",
+   "oberbegriff": "Schokolade",
+   "schreibweisen": [
+    "Schokoladenchips"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Schwarzer Kakao",
+   "oberbegriff": "Kakao",
+   "schreibweisen": [
+    "schwarzer Kakao"
+   ],
+   "vorrat": false,
+   "einkaufen": true
   }
  ],
  "regeln": [
@@ -966,6 +1003,13 @@
    "schreibweise": "Goldsirup",
    "alt": [
     "Ahornsirup"
+   ]
+  },
+  {
+   "rezept": "schokoladige-crinkle-cookies",
+   "schreibweise": "schwarzer Kakao",
+   "alt": [
+    "Kakaopulver (ungesüsst)"
    ]
   }
  ],
