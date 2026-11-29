@@ -3847,7 +3847,6 @@
    "Snickerdoodles",
    "Zimt"
   ],
-  "photo": "images/city-girl-snickerdoodles.jpg",
   "source": "Vegan Cookies Invade Your Cookie Jar (Isa Chandra Moskowitz & Terry Hope Romero), «City Girl Snickerdoodles», Kapitel «Drop Cookies»",
   "ingredients": [
    {
@@ -4357,6 +4356,133 @@
   ],
   "stepTips": {
    "1": "Nüsse rösten im vorheizenden Ofen: Die Walnüsse auf einem Blech verteilen und 5 Minuten nach dem Einschalten in den Ofen schieben.\nNach 6 Minuten prüfen, höchstens 10 Minuten rösten. Gut beobachten: Sie sollen duften und kaum gebräunt sein.\nAuskühlen lassen und erst dann in kleinere Stücke brechen."
+  },
+  "tips": ""
+ },
+ "tahini-limetten-cookies": {
+  "createdAt": "2026-11-29T20:30:00.000Z",
+  "updatedAt": "2026-11-29T20:30:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "Tahini-Limetten-Cookies",
+  "intro": "Erinnern an Sesam-Halva: Tahini gibt diesen Cookies einen vollen, fast geheimnisvollen Geschmack. Limettenabrieb macht sie frisch, und schwarzer Sesam obendrauf verrät, was drin ist.",
+  "servings": 24,
+  "yieldUnit": "Stück",
+  "prepTime": "20 Min",
+  "cookTime": "12 Min",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Cookies",
+  "keywords": [
+   "Gebäck",
+   "Cookies",
+   "Tahini",
+   "Sesam",
+   "Limette",
+   "Halva"
+  ],
+  "source": "Vegan Cookies Invade Your Cookie Jar (Isa Chandra Moskowitz & Terry Hope Romero), «Tahini Lime Cookies», S. 60–61",
+  "ingredients": [
+   {
+    "amount": "95",
+    "unit": "g",
+    "name": "pflanzliches Backfett",
+    "note": "weich",
+    "orig": {
+     "amount": "½",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "150",
+    "unit": "g",
+    "name": "Zucker",
+    "note": "",
+    "orig": {
+     "amount": "¾",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "120",
+    "unit": "g",
+    "name": "Tahini",
+    "note": "zimmerwarm",
+    "orig": {
+     "amount": "½",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "5",
+    "unit": "EL",
+    "name": "Pflanzenmilch",
+    "note": "3 EL für den Teig, 2 EL nach Bedarf"
+   },
+   {
+    "amount": "1",
+    "unit": "EL",
+    "name": "Limettenabrieb",
+    "note": "von 2 Bio-Limetten"
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Vanilleextrakt",
+    "note": ""
+   },
+   {
+    "amount": "155",
+    "unit": "g",
+    "name": "Weissmehl",
+    "note": "",
+    "orig": {
+     "amount": "1¼",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "2",
+    "unit": "EL",
+    "name": "Maisstärke",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Backpulver",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Salz",
+    "note": ""
+   },
+   {
+    "amount": "35",
+    "unit": "g",
+    "name": "schwarze Sesamsamen",
+    "note": "zum Bestreuen",
+    "orig": {
+     "amount": "¼",
+     "unit": "Cup"
+    }
+   }
+  ],
+  "steps": [
+   "## Vorbereiten",
+   "Ofen auf 175 °C vorheizen. Zwei grosse Bleche mit Backpapier belegen.",
+   "## Teig",
+   "In einer grossen Schüssel Backfett und Zucker mit dem Handmixer auf mittlerer Stufe hell und luftig schlagen. Tahini, 3 EL Pflanzenmilch und den Limettenabrieb unterschlagen. Die Vanille untermischen.",
+   "Die Hälfte des Mehls mit Maisstärke, Backpulver und Salz dazugeben und gut mischen. Das restliche Mehl dazugeben und mischen. Jetzt mit den Händen gut durchkneten. Der Teig soll zusammenhalten, wenn man ihn zusammendrückt. Wenn nicht, löffelweise Pflanzenmilch einarbeiten, bis er hält, höchstens 2 EL.",
+   "## Formen und backen",
+   "Je 26 g Teig zu walnussgrossen Kugeln rollen und mit den Handflächen etwas flach drücken. Risse am Rand sind in Ordnung. Auf die Bleche setzen und noch etwas flacher drücken. Mit schwarzem Sesam bestreuen und diesen leicht andrücken.",
+   "12 Minuten backen, bis die Ränder ganz leicht gebräunt sind.",
+   "10 Minuten auf dem Blech abkühlen lassen, dann mit einem dünnen, biegsamen Spatel auf ein Gitter setzen und vollständig auskühlen lassen."
+  ],
+  "stepTips": {
+   "4": "Tahini enthält je nach Marke unterschiedlich viel Öl. Wirkt der Teig zu trocken, braucht er etwas mehr Pflanzenmilch."
   },
   "tips": ""
  }

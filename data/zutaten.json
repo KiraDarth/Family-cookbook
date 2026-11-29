@@ -959,6 +959,35 @@
    ],
    "vorrat": false,
    "einkaufen": true
+  },
+  {
+   "name": "Tahini",
+   "oberbegriff": "Nuss- & Samenmus",
+   "schreibweisen": [
+    "Tahini"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Limette",
+   "oberbegriff": "Obst",
+   "schreibweisen": [
+    "Limettenabrieb",
+    "Limette",
+    "Bio-Limette"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Schwarze Sesamsamen",
+   "oberbegriff": "Samen",
+   "schreibweisen": [
+    "schwarze Sesamsamen"
+   ],
+   "vorrat": false,
+   "einkaufen": true
   }
  ],
  "regeln": [
