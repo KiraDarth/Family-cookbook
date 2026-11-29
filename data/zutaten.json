@@ -988,6 +988,48 @@
    ],
    "vorrat": false,
    "einkaufen": true
+  },
+  {
+   "name": "Demerarazucker",
+   "oberbegriff": "Zucker",
+   "schreibweisen": [
+    "Demerarazucker",
+    "Turbinado"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Mandelmilch",
+   "oberbegriff": "Milch",
+   "schreibweisen": [
+    "Mandelmilch"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Zitrusabrieb",
+   "oberbegriff": "Obst",
+   "schreibweisen": [
+    "Zitrusabrieb"
+   ],
+   "vorrat": false,
+   "einkaufen": true,
+   "erfuelltDurch": [
+    "Orange",
+    "Zitrone",
+    "Limette"
+   ]
+  },
+  {
+   "name": "Maismehl",
+   "oberbegriff": "Mehl",
+   "schreibweisen": [
+    "Maismehl"
+   ],
+   "vorrat": false,
+   "einkaufen": true
   }
  ],
  "regeln": [
