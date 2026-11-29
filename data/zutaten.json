@@ -856,6 +856,36 @@
    ],
    "vorrat": false,
    "einkaufen": true
+  },
+  {
+   "name": "Weinstein",
+   "oberbegriff": "Backtriebmittel",
+   "schreibweisen": [
+    "Weinstein"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Grober Dekorzucker",
+   "oberbegriff": "Zucker",
+   "schreibweisen": [
+    "grober Dekorzucker"
+   ],
+   "vorrat": false,
+   "einkaufen": true,
+   "auchUnter": [
+    "Dekoration"
+   ]
+  },
+  {
+   "name": "Muskatnuss",
+   "oberbegriff": "Gewürze & Kräuter",
+   "schreibweisen": [
+    "Muskatnuss"
+   ],
+   "vorrat": false,
+   "einkaufen": true
   }
  ],
  "regeln": [
