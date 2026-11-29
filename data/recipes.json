@@ -3671,5 +3671,159 @@
    "5": "Das Kokosfett wird im Kühlschrank fest und gibt der Schicht Halt, damit sie beim Lösen des Rings nicht verläuft."
   },
   "tips": ""
+ },
+ "schokoladige-crinkle-cookies": {
+  "createdAt": "2026-11-29T20:30:00.000Z",
+  "updatedAt": "2026-11-29T20:30:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "Schokoladige Crinkle Cookies",
+  "intro": "Schokoladige Weihnachtskekse mit weichem, fudgeartigem Kern und dunklen Rissen im schneeweissen Puderzucker. Am schönsten am Backtag, schmecken aber auch am nächsten Tag noch genauso gut.",
+  "servings": 24,
+  "yieldUnit": "Stück",
+  "prepTime": "20 Min",
+  "restTime": "20 Min",
+  "cookTime": "14 Min",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Cookies",
+  "keywords": [
+   "Gebäck",
+   "Cookies",
+   "Crinkle Cookies",
+   "Weihnachtsgebäck",
+   "Schokolade"
+  ],
+  "photo": "images/schokoladige-crinkle-cookies.jpg",
+  "source": "Vegan Cookies Invade Your Cookie Jar (Isa Chandra Moskowitz & Terry Hope Romero), «Chocolaty Crinkle Cookies», S. 43–45",
+  "ingredients": [
+   {
+    "heading": "Zum Wälzen"
+   },
+   {
+    "amount": "120",
+    "unit": "g",
+    "name": "Puderzucker",
+    "note": "",
+    "orig": {
+     "amount": "1",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "65",
+    "unit": "g",
+    "name": "Zucker",
+    "note": "",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "heading": "Teig"
+   },
+   {
+    "amount": "150",
+    "unit": "g",
+    "name": "Zucker",
+    "note": "",
+    "orig": {
+     "amount": "¾",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "80",
+    "unit": "ml",
+    "name": "Rapsöl",
+    "note": "",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "2",
+    "unit": "EL",
+    "name": "dunkler Maissirup",
+    "note": ""
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Vanilleextrakt",
+    "note": ""
+   },
+   {
+    "amount": "80",
+    "unit": "ml",
+    "name": "Pflanzenmilch",
+    "note": "",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "1",
+    "unit": "EL",
+    "name": "gemahlene Leinsamen",
+    "note": ""
+   },
+   {
+    "amount": "113",
+    "unit": "g",
+    "name": "Schokoladenchips",
+    "note": "geschmolzen",
+    "orig": {
+     "amount": "4",
+     "unit": "oz"
+    }
+   },
+   {
+    "amount": "170",
+    "unit": "g",
+    "name": "Weissmehl",
+    "note": "",
+    "orig": {
+     "amount": "1¼ Cups + 2",
+     "unit": "EL"
+    }
+   },
+   {
+    "amount": "2",
+    "unit": "EL",
+    "name": "schwarzer Kakao",
+    "note": "oder normales Kakaopulver"
+   },
+   {
+    "amount": "¾",
+    "unit": "TL",
+    "name": "Backpulver",
+    "note": ""
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Salz",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "## Vorbereiten",
+   "Ofen auf 165 °C vorheizen. Zwei Bleche mit Backpapier belegen.",
+   "Den Puderzucker zum Wälzen auf einen grossen Teller sieben, am besten einen mit Rand. Den Zucker zum Wälzen in eine kleine Schüssel geben.",
+   "## Teig",
+   "In einer grossen Schüssel Zucker, Öl, Maissirup, Vanille, Pflanzenmilch, Leinsamen und geschmolzene Schokolade glatt rühren. Mehl, Kakao, Backpulver und Salz dazusieben und mischen, bis ein feuchter, dicker Teig entsteht. Man kann ihn direkt verwenden oder 20 Minuten kühlen, dann lässt er sich leichter formen.",
+   "## Formen und backen",
+   "Pro Cookie 27 g Teig zu einer Kugel rollen. Zuerst im Zucker wälzen, dann mehrmals im Puderzucker. Ruhig viel Zucker nehmen: Je mehr Puderzucker, desto schöner sieht das Cookie nach dem Backen aus.",
+   "Die Kugeln mit mindestens 5 cm Abstand auf die Bleche setzen, weil sie breitlaufen. 14 Minuten backen, bis sie aufgegangen sind und sich Risse gebildet haben.",
+   "Mindestens 5 Minuten auf dem Blech abkühlen lassen, dann mit einem dünnen Spatel vorsichtig auf ein Gitter setzen und auskühlen lassen. Luftdicht verschlossen aufbewahren."
+  ],
+  "stepTips": {
+   "4": "Der Maissirup lässt die Cookies schön breitlaufen und sorgt für die hübschen Risse."
+  },
+  "tips": "Am schönsten sehen die Cookies am Backtag aus, schmecken aber auch am nächsten Tag noch genauso gut.\n\nSchwarzer Kakao gibt den stärksten Kontrast zum Puderzucker. Normales Kakaopulver geht auch."
  }
 }
