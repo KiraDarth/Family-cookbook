@@ -4485,5 +4485,135 @@
    "4": "Tahini enthält je nach Marke unterschiedlich viel Öl. Wirkt der Teig zu trocken, braucht er etwas mehr Pflanzenmilch."
   },
   "tips": ""
+ },
+ "citrus-glitters": {
+  "createdAt": "2026-11-29T20:35:00.000Z",
+  "updatedAt": "2026-11-29T20:35:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "Citrus Glitters",
+  "intro": "Weiche Zitrus-Cookies in einer glitzernden Hülle aus grobem Rohrzucker. Rund und luftig, ohne kuchig zu sein. Im Buch mit Orangen-, Zitronen- und Limettenabrieb, es geht aber jede Zitrusfrucht, die gerade da ist.",
+  "servings": 24,
+  "yieldUnit": "Stück",
+  "prepTime": "20 Min",
+  "cookTime": "12 Min",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Cookies",
+  "keywords": [
+   "Gebäck",
+   "Cookies",
+   "Zitrus",
+   "Orange",
+   "Zitrone",
+   "Limette"
+  ],
+  "photo": "images/citrus-glitters.jpg",
+  "source": "Vegan Cookies Invade Your Cookie Jar (Isa Chandra Moskowitz & Terry Hope Romero), «Citrus Glitters», S. 70–71",
+  "ingredients": [
+   {
+    "heading": "Zum Wälzen"
+   },
+   {
+    "amount": "4",
+    "unit": "EL",
+    "name": "Demerarazucker",
+    "note": "oder Turbinado oder anderer grober Zucker"
+   },
+   {
+    "heading": "Teig"
+   },
+   {
+    "amount": "95",
+    "unit": "g",
+    "name": "pflanzliches Backfett",
+    "note": "weich",
+    "orig": {
+     "amount": "½",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "150",
+    "unit": "g",
+    "name": "Zucker",
+    "note": "",
+    "orig": {
+     "amount": "¾",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "60",
+    "unit": "ml",
+    "name": "Mandelmilch",
+    "note": "",
+    "orig": {
+     "amount": "¼",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "2",
+    "unit": "EL",
+    "name": "Zitrusabrieb",
+    "note": "fein abgerieben, von Orangen, Zitronen und Limetten"
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Vanilleextrakt",
+    "note": ""
+   },
+   {
+    "amount": "220",
+    "unit": "g",
+    "name": "Weissmehl",
+    "note": "",
+    "orig": {
+     "amount": "1¾",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "2",
+    "unit": "EL",
+    "name": "Maismehl",
+    "note": "fein gemahlen"
+   },
+   {
+    "amount": "1",
+    "unit": "EL",
+    "name": "Maisstärke",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Backpulver",
+    "note": ""
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Salz",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "## Vorbereiten",
+   "Ofen auf 175 °C vorheizen. Zwei Bleche mit Backpapier belegen. Den groben Zucker auf einen Teller geben und beiseitestellen.",
+   "## Teig",
+   "Backfett und Zucker mit dem Handmixer auf mittlerer Stufe etwa 1½ Minuten hell und luftig schlagen. Mandelmilch, Zitrusabrieb und Vanille untermischen.",
+   "Alle übrigen Zutaten dazugeben und auf mittlerer Stufe mischen, bis ein weicher, formbarer Teig entsteht. Er kann krümelig aussehen, sollte aber zwischen den Fingern gedrückt leicht zusammenhalten.",
+   "## Formen und backen",
+   "Je 24 g Teig zu Kugeln rollen. Jede Kugel in den groben Zucker drücken und dabei zu einer dicken, runden Scheibe flach drücken, nur eine Seite im Zucker. Mit der Zuckerseite nach oben auf die Bleche setzen.",
+   "12 Minuten backen, bis die Ränder leicht goldgelb sind.",
+   "2 Minuten auf dem Blech abkühlen lassen, dann auf einem Gitter vollständig auskühlen lassen. Luftdicht verschlossen aufbewahren."
+  ],
+  "stepTips": {
+   "4": "Ist das Maismehl mittel oder grob gemahlen, kurz im Mixer fein mahlen."
+  },
+  "tips": ""
  }
 }
