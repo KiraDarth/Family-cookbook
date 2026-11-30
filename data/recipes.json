@@ -4769,5 +4769,357 @@
    "5 Minuten abkühlen lassen, dann auf einem Gitter vollständig auskühlen lassen."
   ],
   "tips": ""
+ },
+ "karamell-pekannuss-schnitten": {
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "servings": 16,
+  "yieldUnit": "Stück",
+  "prepTime": "25 Min",
+  "cookTime": "40 Min",
+  "restTime": "2 Std 20 Min",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Schnitten & Bars",
+  "createdAt": "2026-11-30T00:40:00.000Z",
+  "updatedAt": "2026-11-30T00:40:00.000Z",
+  "tips": "Die Schnitten sind etwas klebriger als die meisten. Am besten bis zum Servieren in der Form aufbewahren.",
+  "title": "Karamell-Pekannuss-Schnitten",
+  "intro": "Tiefdunkles Karamell aus braunem Reissirup, viele knackige Pekannüsse und ein buttriger Boden. Bei den Testern des Buchs ein Riesenerfolg.",
+  "keywords": [
+   "Gebäck",
+   "Schnitten",
+   "Bars",
+   "Karamell",
+   "Pekannüsse"
+  ],
+  "photo": "images/karamell-pekannuss-schnitten.jpg",
+  "source": "Vegan Cookies Invade Your Cookie Jar (Isa Chandra Moskowitz & Terry Hope Romero), «Caramel Pecan Bars», S. 111–112",
+  "ingredients": [
+   {
+    "heading": "Boden"
+   },
+   {
+    "amount": "250",
+    "unit": "g",
+    "name": "Weissmehl",
+    "note": "",
+    "orig": {
+     "amount": "2",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "75",
+    "unit": "g",
+    "name": "dunkelbrauner Zucker",
+    "note": "",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Zimt",
+    "note": "gemahlen"
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Backpulver",
+    "note": ""
+   },
+   {
+    "amount": "1",
+    "unit": "Prise",
+    "name": "Salz",
+    "note": ""
+   },
+   {
+    "amount": "170",
+    "unit": "g",
+    "name": "Margarine",
+    "note": "leicht weich",
+    "orig": {
+     "amount": "¾",
+     "unit": "Cup"
+    }
+   },
+   {
+    "heading": "Pekannuss-Belag"
+   },
+   {
+    "amount": "3",
+    "unit": "EL",
+    "name": "Maisstärke",
+    "note": ""
+   },
+   {
+    "amount": "80",
+    "unit": "ml",
+    "name": "Pflanzenmilch",
+    "note": "",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "330",
+    "unit": "g",
+    "name": "dunkelbrauner Zucker",
+    "note": "",
+    "orig": {
+     "amount": "1½",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "160",
+    "unit": "ml",
+    "name": "brauner Reissirup",
+    "note": "",
+    "orig": {
+     "amount": "⅔",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "2",
+    "unit": "EL",
+    "name": "Margarine",
+    "note": "geschmolzen"
+   },
+   {
+    "amount": "2",
+    "unit": "TL",
+    "name": "Vanilleextrakt",
+    "note": ""
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Salz",
+    "note": ""
+   },
+   {
+    "amount": "220",
+    "unit": "g",
+    "name": "Pekannüsse",
+    "note": "grob gehackt",
+    "orig": {
+     "amount": "2",
+     "unit": "Cup"
+    }
+   },
+   {
+    "heading": "Für die Form"
+   },
+   {
+    "amount": "",
+    "unit": "",
+    "name": "Backtrennspray",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "## Vorbereiten",
+   "Ofen auf 175 °C vorheizen. Eine Form von 23 × 33 cm (5 cm hoch) so mit Alufolie auslegen, dass die Ränder ganz bedeckt sind und die Folie etwa 5 cm über den Rand hängt. Boden und Ränder gut mit Backtrennspray einsprühen.",
+   "## Boden",
+   "In einer Schüssel Mehl, braunen Zucker, Zimt, Backpulver und Salz mischen. Die Margarine mit einem Teigmischer oder zwei Messern einarbeiten, bis die Masse wie feine Brösel aussieht.",
+   "Die Brösel in die Form geben und gleichmässig und sehr fest andrücken, bis ganz an die Ränder. 10 Minuten backen, bis der Boden fest und ganz leicht gebräunt ist. Herausnehmen und beiseitestellen.",
+   "## Pekannuss-Belag",
+   "In einer grossen Schüssel Maisstärke und Pflanzenmilch schaumig schlagen. Braunen Zucker, Reissirup, geschmolzene Margarine, Vanille und Salz glatt rühren. Die Pekannüsse unterheben.",
+   "Die Masse auf den Boden giessen und mit einem Spatel gleichmässig verstreichen.",
+   "## Backen und kühlen",
+   "Zurück in den Ofen und 30 Minuten backen, bis die Füllung kräftig blubbert.",
+   "Die Form 20 Minuten auf einem Gitter abkühlen lassen, dann im Kühlschrank fertig auskühlen und fest werden lassen: mindestens 2 Stunden, besser über Nacht.",
+   "## Schneiden",
+   "Die vollständig ausgekühlte Platte an der Folie vorsichtig aus der Form heben und auf ein schweres Schneidebrett legen. Die Folie abziehen und mit einem schweren, scharfen Messer in 16 Stücke schneiden."
+  ]
+ },
+ "gesalzene-karamell-pekannuss-schnitten": {
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "servings": 16,
+  "yieldUnit": "Stück",
+  "prepTime": "25 Min",
+  "cookTime": "40 Min",
+  "restTime": "2 Std 20 Min",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Schnitten & Bars",
+  "createdAt": "2026-11-30T00:40:00.000Z",
+  "updatedAt": "2026-11-30T00:40:00.000Z",
+  "tips": "Die Schnitten sind etwas klebriger als die meisten. Am besten bis zum Servieren in der Form aufbewahren.",
+  "title": "Gesalzene Karamell-Pekannuss-Schnitten",
+  "intro": "",
+  "parentId": "karamell-pekannuss-schnitten",
+  "variantNote": "Direkt nach dem Backen ganz sparsam mit grobem Meersalz bestreut.",
+  "keywords": [
+   "Gebäck",
+   "Schnitten",
+   "Bars",
+   "Karamell",
+   "Pekannüsse",
+   "Salted Caramel"
+  ],
+  "source": "Vegan Cookies Invade Your Cookie Jar (Isa Chandra Moskowitz & Terry Hope Romero), «Caramel Pecan Bars», S. 111–112, Variante «Salted Caramel Pecan Bars»",
+  "ingredients": [
+   {
+    "heading": "Boden"
+   },
+   {
+    "amount": "250",
+    "unit": "g",
+    "name": "Weissmehl",
+    "note": "",
+    "orig": {
+     "amount": "2",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "75",
+    "unit": "g",
+    "name": "dunkelbrauner Zucker",
+    "note": "",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Zimt",
+    "note": "gemahlen"
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Backpulver",
+    "note": ""
+   },
+   {
+    "amount": "1",
+    "unit": "Prise",
+    "name": "Salz",
+    "note": ""
+   },
+   {
+    "amount": "170",
+    "unit": "g",
+    "name": "Margarine",
+    "note": "leicht weich",
+    "orig": {
+     "amount": "¾",
+     "unit": "Cup"
+    }
+   },
+   {
+    "heading": "Pekannuss-Belag"
+   },
+   {
+    "amount": "3",
+    "unit": "EL",
+    "name": "Maisstärke",
+    "note": ""
+   },
+   {
+    "amount": "80",
+    "unit": "ml",
+    "name": "Pflanzenmilch",
+    "note": "",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "330",
+    "unit": "g",
+    "name": "dunkelbrauner Zucker",
+    "note": "",
+    "orig": {
+     "amount": "1½",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "160",
+    "unit": "ml",
+    "name": "brauner Reissirup",
+    "note": "",
+    "orig": {
+     "amount": "⅔",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "2",
+    "unit": "EL",
+    "name": "Margarine",
+    "note": "geschmolzen"
+   },
+   {
+    "amount": "2",
+    "unit": "TL",
+    "name": "Vanilleextrakt",
+    "note": ""
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Salz",
+    "note": ""
+   },
+   {
+    "amount": "220",
+    "unit": "g",
+    "name": "Pekannüsse",
+    "note": "grob gehackt",
+    "orig": {
+     "amount": "2",
+     "unit": "Cup"
+    }
+   },
+   {
+    "heading": "Für die Form"
+   },
+   {
+    "amount": "",
+    "unit": "",
+    "name": "Backtrennspray",
+    "note": ""
+   },
+   {
+    "heading": "Zum Bestreuen"
+   },
+   {
+    "amount": "var.",
+    "unit": "",
+    "name": "grobes Meersalz",
+    "note": "z.B. Fleur de Sel"
+   }
+  ],
+  "steps": [
+   "## Vorbereiten",
+   "Ofen auf 175 °C vorheizen. Eine Form von 23 × 33 cm (5 cm hoch) so mit Alufolie auslegen, dass die Ränder ganz bedeckt sind und die Folie etwa 5 cm über den Rand hängt. Boden und Ränder gut mit Backtrennspray einsprühen.",
+   "## Boden",
+   "In einer Schüssel Mehl, braunen Zucker, Zimt, Backpulver und Salz mischen. Die Margarine mit einem Teigmischer oder zwei Messern einarbeiten, bis die Masse wie feine Brösel aussieht.",
+   "Die Brösel in die Form geben und gleichmässig und sehr fest andrücken, bis ganz an die Ränder. 10 Minuten backen, bis der Boden fest und ganz leicht gebräunt ist. Herausnehmen und beiseitestellen.",
+   "## Pekannuss-Belag",
+   "In einer grossen Schüssel Maisstärke und Pflanzenmilch schaumig schlagen. Braunen Zucker, Reissirup, geschmolzene Margarine, Vanille und Salz glatt rühren. Die Pekannüsse unterheben.",
+   "Die Masse auf den Boden giessen und mit einem Spatel gleichmässig verstreichen.",
+   "## Backen und kühlen",
+   "Zurück in den Ofen und 30 Minuten backen, bis die Füllung kräftig blubbert.",
+   "Direkt nach dem Backen, solange der Belag noch heiss ist, die Oberfläche ganz sparsam mit grobem Meersalz bestreuen.",
+   "Die Form 20 Minuten auf einem Gitter abkühlen lassen, dann im Kühlschrank fertig auskühlen und fest werden lassen: mindestens 2 Stunden, besser über Nacht.",
+   "## Schneiden",
+   "Die vollständig ausgekühlte Platte an der Folie vorsichtig aus der Form heben und auf ein schweres Schneidebrett legen. Die Folie abziehen und mit einem schweren, scharfen Messer in 16 Stücke schneiden."
+  ]
  }
 }
