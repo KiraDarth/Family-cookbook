@@ -450,7 +450,9 @@
   {
    "name": "Schokoladenextrakt",
    "oberbegriff": "Aromen",
-   "schreibweisen": [],
+   "schreibweisen": [
+    "Schokoladenextrakt"
+   ],
    "vorrat": false,
    "einkaufen": true
   },
@@ -1030,6 +1032,15 @@
    ],
    "vorrat": false,
    "einkaufen": true
+  },
+  {
+   "name": "Cayennepfeffer",
+   "oberbegriff": "Gewürze & Kräuter",
+   "schreibweisen": [
+    "Cayennepfeffer"
+   ],
+   "vorrat": false,
+   "einkaufen": true
   }
  ],
  "regeln": [
@@ -1213,6 +1224,13 @@
    "alt": [
     "Schokoladenchips",
     "Weisse Schokoladenchips"
+   ]
+  },
+  {
+   "rezept": "mexikanische-schoko-snickerdoodles",
+   "schreibweise": "Schokoladenextrakt",
+   "alt": [
+    "Vanilleextrakt"
    ]
   }
  ],

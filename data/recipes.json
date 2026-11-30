@@ -4615,5 +4615,159 @@
    "4": "Ist das Maismehl mittel oder grob gemahlen, kurz im Mixer fein mahlen."
   },
   "tips": ""
+ },
+ "mexikanische-schoko-snickerdoodles": {
+  "createdAt": "2026-11-30T00:35:00.000Z",
+  "updatedAt": "2026-11-30T00:35:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "Mexikanische Schoko-Snickerdoodles",
+  "intro": "Genug von gewöhnlicher Schokolade? Wunderschöne Schoko-Cookies mit rissiger Oberfläche, einem scharfen Kick Cayenne und einer süssen Zimtzucker-Kruste.",
+  "servings": 24,
+  "yieldUnit": "Stück",
+  "prepTime": "20 Min",
+  "cookTime": "12 Min",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Cookies",
+  "keywords": [
+   "Gebäck",
+   "Cookies",
+   "Snickerdoodles",
+   "Schokolade",
+   "Zimt",
+   "Cayenne"
+  ],
+  "photo": "images/mexikanische-schoko-snickerdoodles.jpg",
+  "source": "Vegan Cookies Invade Your Cookie Jar (Isa Chandra Moskowitz & Terry Hope Romero), «Mexican Chocolate Snickerdoodles», S. 89–90",
+  "ingredients": [
+   {
+    "heading": "Zimtzucker"
+   },
+   {
+    "amount": "65",
+    "unit": "g",
+    "name": "Zucker",
+    "note": "",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Zimt",
+    "note": "gemahlen"
+   },
+   {
+    "heading": "Teig"
+   },
+   {
+    "amount": "120",
+    "unit": "ml",
+    "name": "Rapsöl",
+    "note": "",
+    "orig": {
+     "amount": "½",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "200",
+    "unit": "g",
+    "name": "Zucker",
+    "note": "",
+    "orig": {
+     "amount": "1",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "60",
+    "unit": "ml",
+    "name": "Ahornsirup",
+    "note": "",
+    "orig": {
+     "amount": "¼",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "3",
+    "unit": "EL",
+    "name": "Pflanzenmilch",
+    "note": ""
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Vanilleextrakt",
+    "note": ""
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Schokoladenextrakt",
+    "note": "oder mehr Vanilleextrakt"
+   },
+   {
+    "amount": "210",
+    "unit": "g",
+    "name": "Weissmehl",
+    "note": "",
+    "orig": {
+     "amount": "1⅔",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "30",
+    "unit": "g",
+    "name": "Kakaopulver",
+    "note": "ungesüsst, normal, nicht holländische Art",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Natron",
+    "note": ""
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Salz",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Zimt",
+    "note": "gemahlen"
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Cayennepfeffer",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "## Vorbereiten",
+   "Ofen auf 175 °C vorheizen. Zwei grosse Bleche mit Backpapier belegen.",
+   "Zucker und Zimt für den Zimtzucker auf einem grossen Teller mischen. Beiseitestellen.",
+   "## Teig",
+   "In einer mittelgrossen Schüssel Öl, Zucker, Ahornsirup und Pflanzenmilch mit einer Gabel kräftig verrühren. Vanille- und Schokoladenextrakt untermischen.",
+   "Mehl, Kakao, Natron, Salz, Zimt und Cayennepfeffer dazusieben und dabei rühren. Wenn alles drin ist, mischen, bis ein formbarer Teig entsteht.",
+   "## Formen und backen",
+   "Je 29 g Teig zu walnussgrossen Kugeln rollen. Die Kugeln im Zimtzucker zu Scheiben von etwa 5 cm flach klopfen. Mit der Zuckerseite nach oben und mindestens 5 cm Abstand auf die Bleche setzen, weil sie breitlaufen. Das geht leicht: Die Unterseite klebt an den Fingern, so kann man die Scheibe einfach aufs Blech umdrehen.",
+   "12 Minuten backen. Die Cookies sollen etwas breitgelaufen und oben rissig sein.",
+   "5 Minuten abkühlen lassen, dann auf einem Gitter vollständig auskühlen lassen."
+  ],
+  "tips": ""
  }
 }
