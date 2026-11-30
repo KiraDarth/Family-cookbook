@@ -324,7 +324,9 @@
   {
    "name": "Backtrennspray",
    "oberbegriff": "Öl",
-   "schreibweisen": [],
+   "schreibweisen": [
+    "Backtrennspray"
+   ],
    "vorrat": true,
    "einkaufen": true
   },
@@ -1038,6 +1040,15 @@
    "oberbegriff": "Gewürze & Kräuter",
    "schreibweisen": [
     "Cayennepfeffer"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Brauner Reissirup",
+   "oberbegriff": "Sirup",
+   "schreibweisen": [
+    "brauner Reissirup"
    ],
    "vorrat": false,
    "einkaufen": true
