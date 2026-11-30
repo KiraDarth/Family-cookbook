@@ -5149,5 +5149,149 @@
    "11": "Nach Wunsch vor dem Servieren 12 Sekunden in der Mikrowelle erwärmen."
   },
   "tips": ""
+ },
+ "geroestete-kokos-schoko-cookies": {
+  "createdAt": "2026-11-30T00:50:00.000Z",
+  "updatedAt": "2026-11-30T00:50:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "Geröstete Kokos-Schoko-Cookies",
+  "intro": "Eine einfache Version der beliebten amerikanischen Pfadfinderinnen-Kekse: ohne aufwendigen Mürbteigboden, dafür mit noch mehr geröstetem Kokos und braunem Zucker. Unten in Schokolade getaucht und mit Schokoladenfäden verziert.",
+  "servings": 24,
+  "yieldUnit": "Stück",
+  "prepTime": "30 Min",
+  "cookTime": "8 Min",
+  "restTime": "30 Min",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Cookies",
+  "keywords": [
+   "Gebäck",
+   "Cookies",
+   "Kokos",
+   "Schokolade",
+   "Samoas"
+  ],
+  "photo": "images/geroestete-kokos-schoko-cookies.jpg",
+  "source": "Vegan Cookies Invade Your Cookie Jar (Isa Chandra Moskowitz & Terry Hope Romero), «Lazy Samoas (Toasted Coconut Chocolate Cookies)», S. 173–174",
+  "ingredients": [
+   {
+    "heading": "Teig"
+   },
+   {
+    "amount": "160",
+    "unit": "g",
+    "name": "Kokosraspeln",
+    "note": "ungesüsst",
+    "orig": {
+     "amount": "2",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "70",
+    "unit": "g",
+    "name": "Kokosfett",
+    "note": "nativ",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "165",
+    "unit": "g",
+    "name": "brauner Zucker",
+    "note": "",
+    "orig": {
+     "amount": "¾",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "80",
+    "unit": "ml",
+    "name": "Pflanzenmilch",
+    "note": "",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "1",
+    "unit": "EL",
+    "name": "gemahlene Leinsamen",
+    "note": ""
+   },
+   {
+    "amount": "1½",
+    "unit": "TL",
+    "name": "Vanilleextrakt",
+    "note": ""
+   },
+   {
+    "amount": "125",
+    "unit": "g",
+    "name": "Weissmehl",
+    "note": "",
+    "orig": {
+     "amount": "1",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Natron",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Salz",
+    "note": ""
+   },
+   {
+    "heading": "Zum Verzieren"
+   },
+   {
+    "amount": "180",
+    "unit": "g",
+    "name": "Schokoladenchips",
+    "note": "",
+    "orig": {
+     "amount": "1",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "2",
+    "unit": "EL",
+    "name": "Kokosfett",
+    "note": "nativ"
+   }
+  ],
+  "steps": [
+   "## Vorbereiten",
+   "Ofen auf 175 °C vorheizen. Zwei Bleche mit Backpapier belegen.",
+   "## Kokos rösten",
+   "Die Kokosraspeln in eine grosse, schwere Pfanne geben und bei mittlerer bis niedriger Hitze etwa 10 Minuten hellgoldbraun rösten, dabei ab und zu umrühren. Gut beobachten, damit nichts verbrennt.",
+   "Sofort vom Herd nehmen und beim Abkühlen ab und zu umrühren. Wird der Kokos weiter zu braun, sofort in eine grosse Form schütten und verteilen, damit er schneller abkühlt und nicht weiterröstet.",
+   "## Teig",
+   "In einer grossen Schüssel Kokosfett, braunen Zucker, Pflanzenmilch, Leinsamen und Vanille glatt rühren. Mehl, Natron und Salz dazusieben und zu einem dicken Teig mischen. Den gerösteten Kokos unterheben.",
+   "## Formen und backen",
+   "Je 1 EL Teig mit 5 cm Abstand auf die Bleche setzen. Jedes Cookie mit dem Boden eines Messbechers flach drücken und mit der Fingerspitze ein kleines Loch in die Mitte drücken.",
+   "8 Minuten backen, bis die Ränder goldgelb sind.",
+   "5 Minuten auf dem Blech abkühlen lassen, dann auf einem Gitter vollständig auskühlen lassen. Die ausgekühlten Cookies auf Backpapier legen, auf einem Brett oder einer anderen festen Unterlage, die sich gut in den Kühlschrank schieben lässt.",
+   "## Schokolade",
+   "Die Schokoladenchips in der Mikrowelle oder im Wasserbad schmelzen und das Kokosfett einrühren. 5 Minuten abkühlen lassen, damit die Schokolade etwas dicker wird.",
+   "Die Unterseite jedes Cookies in die Schokolade tauchen und zurück aufs Backpapier legen. Die restliche Schokolade mit einer Gabel oder einem Spritzbeutel mit sehr feiner runder Tülle in Fäden über die Cookies ziehen.",
+   "Mindestens 30 Minuten kühlen, bis die Schokolade ganz fest ist. Locker zugedeckt an einem sehr kühlen Ort aufbewahren."
+  ],
+  "stepTips": {
+   "6": "Natives Kokosfett gibt den Cookies noch mehr süsses, nussiges Kokosaroma."
+  },
+  "tips": ""
  }
 }

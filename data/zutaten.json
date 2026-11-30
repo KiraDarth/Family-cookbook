@@ -1063,6 +1063,15 @@
    ],
    "vorrat": false,
    "einkaufen": true
+  },
+  {
+   "name": "Brauner Zucker",
+   "oberbegriff": "Zucker",
+   "schreibweisen": [
+    "brauner Zucker"
+   ],
+   "vorrat": false,
+   "einkaufen": true
   }
  ],
  "regeln": [
