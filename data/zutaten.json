@@ -461,7 +461,9 @@
   {
    "name": "Soja-Rahm",
    "oberbegriff": "Milch",
-   "schreibweisen": [],
+   "schreibweisen": [
+    "Soja-Rahm"
+   ],
    "vorrat": false,
    "einkaufen": true
   },
@@ -1052,6 +1054,15 @@
    ],
    "vorrat": false,
    "einkaufen": true
+  },
+  {
+   "name": "Erdnussbutter",
+   "oberbegriff": "Nuss- & Samenmus",
+   "schreibweisen": [
+    "Erdnussbutter"
+   ],
+   "vorrat": false,
+   "einkaufen": true
   }
  ],
  "regeln": [
@@ -1242,6 +1253,20 @@
    "schreibweise": "Schokoladenextrakt",
    "alt": [
     "Vanilleextrakt"
+   ]
+  },
+  {
+   "rezept": "erdnussbutter-fuellung",
+   "schreibweise": "Soja-Rahm",
+   "alt": [
+    "Pflanzenmilch"
+   ]
+  },
+  {
+   "rezept": "erdnussbutter-schoko-kissen",
+   "schreibweise": "schwarzer Kakao",
+   "alt": [
+    "Kakaopulver (ungesüsst)"
    ]
   }
  ],
