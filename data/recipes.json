@@ -118,7 +118,7 @@
    },
    {
     "amount": "1",
-    "name": "vegane Buttercreme",
+    "name": "Buttercreme",
     "note": "Rezept antippen zum Öffnen",
     "recipeId": "vegane-buttercreme",
     "unit": "Portion"
@@ -165,7 +165,7 @@
    "18 bis 20 Minuten backen, bis ein Zahnstocher in der Mitte sauber herauskommt.",
    "Auf ein Kuchengitter setzen und vollständig auskühlen lassen.",
    "## Frosting",
-   "Die vegane Buttercreme zubereiten und die fein zerbröselten Kekse unterrühren.",
+   "Die Buttercreme zubereiten und die fein zerbröselten Kekse unterrühren.",
    "## Verzieren",
    "Die Cupcakes grosszügig mit dem Frosting bestreichen und jeden mit einer Kekshälfte verzieren."
   ],
@@ -173,7 +173,7 @@
   "title": "Cookies-'n'-Cream-Cupcakes",
   "topics": [],
   "updatedAt": "2026-11-20T19:52:40.000Z",
-  "variantNote": "10 grob gehackte Schoko-Sandwichkekse im Teig, Frosting aus veganer Buttercreme mit zerbröselten Keksen, je eine Kekshälfte obendrauf.",
+  "variantNote": "10 grob gehackte Schoko-Sandwichkekse im Teig, Frosting aus Buttercreme mit zerbröselten Keksen, je eine Kekshälfte obendrauf.",
   "yieldUnit": "Stück",
   "chapter": "Süsses & Gebäck",
   "subchapter": "Cupcakes",
@@ -1494,7 +1494,7 @@
  "vegane-buttercreme": {
   "confirmedAt": "2026-11-17T16:39:14.029Z",
   "createdAt": "2026-11-17T13:50:00.000Z",
-  "historyCount": 2,
+  "historyCount": 3,
   "ingredients": [
    {
     "amount": "95",
@@ -1508,8 +1508,8 @@
    },
    {
     "amount": "115",
-    "name": "Margarine",
-    "note": "ungehärtet, z.B. Earth Balance",
+    "name": "Butter",
+    "note": "weich",
     "unit": "g",
     "orig": {
      "amount": "½",
@@ -1548,15 +1548,15 @@
   "source": "Vegan Cupcakes Take Over the World, «Vegan Fluffy Buttercream Frosting», S. 142",
   "status": "bestaetigt",
   "steps": [
-   "Backfett und Margarine zusammen schlagen, bis sie gut verbunden und luftig sind.",
+   "Backfett und Butter zusammen schlagen, bis sie gut verbunden und luftig sind.",
    "Den Puderzucker dazugeben und etwa 3 Minuten weiterschlagen.",
    "Vanilleextrakt und Sojamilch dazugeben und nochmals 5 bis 7 Minuten schlagen, bis die Creme luftig ist."
   ],
   "time": "15 Min",
   "tips": "Ergibt ca. 1 l (4 Cups), genug, um 12 Cupcakes grosszügig zu verzieren. Wenn du das Frosting nur aufstreichst statt aufspritzt, reicht die halbe Menge (Rechner auf 6 stellen).\n\nDie Mengen sind aus amerikanischen Cups umgerechnet (1 Cup = 240 ml), die Gramm sind Richtwerte. TL = genormter Messlöffel (5 ml).",
-  "title": "Vegane Buttercreme (Frosting)",
+  "title": "Buttercreme (Frosting)",
   "topics": [],
-  "updatedAt": "2026-11-20T19:52:40.000Z",
+  "updatedAt": "2026-11-30T10:30:00.000Z",
   "yieldUnit": "Cupcakes",
   "chapter": "Grundrezepte",
   "subchapter": "Cremes & Frostings",
@@ -1903,7 +1903,7 @@
    "Nach dem ersten Backgang die leicht abgekühlten Mooncakes (Oberseite und Seiten) mit einem Pinsel dünn bestreichen. Zu viel Streiche mit Küchenpapier abtupfen, sonst verschwindet das Muster.",
    "Danach wie im Rezept fertig backen."
   ],
-  "tips": "Warum diese Mischung: In einem Vergleichstest von King Arthur Baking schnitt ungesüsste Sojamilch mit Ahornsirup (1 TL auf 2 EL) unter den Ei-Ersatz-Streichen am besten ab, mit schönem Glanz und guter Bräunung. Reine Sojamilch glänzt ähnlich wie Ei, bräunt aber etwas weniger. Fett (Margarine, Kokosöl) gibt kaum Glanz und wirkt fettig. Vegane Mooncake-Rezepte (z.B. The Plant-Based Wok) nutzen dieselbe Idee: 2 EL Pflanzenmilch mit 1 TL Sirup, dünn nach dem ersten Backgang.\n\nGoldsirup statt Ahornsirup ist meine Anpassung, weil er sowieso im Mooncake-Teig ist und neutraler schmeckt. Beides funktioniert.\n\nReicht für 10 bis 12 Mooncakes.",
+  "tips": "Warum diese Mischung: In einem Vergleichstest von King Arthur Baking schnitt ungesüsste Sojamilch mit Ahornsirup (1 TL auf 2 EL) unter den Ei-Ersatz-Streichen am besten ab, mit schönem Glanz und guter Bräunung. Reine Sojamilch glänzt ähnlich wie Ei, bräunt aber etwas weniger. Fett (Butter, Kokosöl) gibt kaum Glanz und wirkt fettig. Vegane Mooncake-Rezepte (z.B. The Plant-Based Wok) nutzen dieselbe Idee: 2 EL Pflanzenmilch mit 1 TL Sirup, dünn nach dem ersten Backgang.\n\nGoldsirup statt Ahornsirup ist meine Anpassung, weil er sowieso im Mooncake-Teig ist und neutraler schmeckt. Beides funktioniert.\n\nReicht für 10 bis 12 Mooncakes.",
   "source": "Eigene Zusammenstellung nach King Arthur Baking (Vegan-Egg-Wash-Test) und The Plant-Based Wok (Vegan Mooncakes)",
   "chapter": "Süsses & Gebäck",
   "subchapter": "Mooncakes",
@@ -3828,7 +3828,7 @@
  },
  "city-girl-snickerdoodles": {
   "createdAt": "2026-11-29T20:30:00.000Z",
-  "updatedAt": "2026-11-29T20:30:00.000Z",
+  "updatedAt": "2026-11-30T10:30:00.000Z",
   "historyCount": 0,
   "status": "entwurf",
   "topics": [],
@@ -3855,7 +3855,7 @@
    {
     "amount": "225",
     "unit": "g",
-    "name": "Margarine",
+    "name": "Butter",
     "note": "weich",
     "orig": {
      "amount": "1",
@@ -3956,7 +3956,7 @@
   ],
   "steps": [
    "## Teig",
-   "In einer grossen Schüssel Margarine und Zucker etwa 3 Minuten hell und cremig schlagen, dabei den Teig bei Bedarf vom Schüsselrand streichen. Pflanzenmilch und Vanille dazugeben und unterrühren.",
+   "In einer grossen Schüssel Butter und Zucker etwa 3 Minuten hell und cremig schlagen, dabei den Teig bei Bedarf vom Schüsselrand streichen. Pflanzenmilch und Vanille dazugeben und unterrühren.",
    "Mehl, Maisstärke, Weinstein, Natron und Salz dazusieben und etwa 4 Minuten rühren, bis ein weicher, luftiger Teig entsteht.",
    "Den Teig 30 Minuten kühlen. Oder zugedeckt über Nacht in den Kühlschrank stellen.",
    "## Zimtzucker",
@@ -4782,7 +4782,7 @@
   "chapter": "Süsses & Gebäck",
   "subchapter": "Schnitten & Bars",
   "createdAt": "2026-11-30T00:40:00.000Z",
-  "updatedAt": "2026-11-30T00:45:00.000Z",
+  "updatedAt": "2026-11-30T10:30:00.000Z",
   "tips": "Die Schnitten sind etwas klebriger als die meisten. Am besten bis zum Servieren in der Form aufbewahren.",
   "title": "Karamell-Pekannuss-Schnitten",
   "intro": "Tiefdunkles Karamell aus braunem Reissirup, viele knackige Pekannüsse und ein buttriger Boden. Bei den Testern des Buchs ein Riesenerfolg.",
@@ -4841,7 +4841,7 @@
    {
     "amount": "170",
     "unit": "g",
-    "name": "Margarine",
+    "name": "Butter",
     "note": "leicht weich",
     "orig": {
      "amount": "¾",
@@ -4890,7 +4890,7 @@
    {
     "amount": "2",
     "unit": "EL",
-    "name": "Margarine",
+    "name": "Butter",
     "note": "geschmolzen"
    },
    {
@@ -4938,10 +4938,10 @@
    "## Vorbereiten",
    "Ofen auf 175 °C vorheizen. Eine Form von 23 × 33 cm (5 cm hoch) so mit Alufolie auslegen, dass die Ränder ganz bedeckt sind und die Folie etwa 5 cm über den Rand hängt. Boden und Ränder gut mit Backtrennspray einsprühen.",
    "## Boden",
-   "In einer Schüssel Mehl, braunen Zucker, Zimt, Backpulver und Salz mischen. Die Margarine mit einem Teigmischer oder zwei Messern einarbeiten, bis die Masse wie feine Brösel aussieht.",
+   "In einer Schüssel Mehl, braunen Zucker, Zimt, Backpulver und Salz mischen. Die Butter mit einem Teigmischer oder zwei Messern einarbeiten, bis die Masse wie feine Brösel aussieht.",
    "Die Brösel in die Form geben und gleichmässig und sehr fest andrücken, bis ganz an die Ränder. 10 Minuten backen, bis der Boden fest und ganz leicht gebräunt ist. Herausnehmen und beiseitestellen.",
    "## Pekannuss-Belag",
-   "In einer grossen Schüssel Maisstärke und Pflanzenmilch schaumig schlagen. Braunen Zucker, Reissirup, geschmolzene Margarine, Vanille und Salz glatt rühren. Die Pekannüsse unterheben.",
+   "In einer grossen Schüssel Maisstärke und Pflanzenmilch schaumig schlagen. Braunen Zucker, Reissirup, geschmolzene Butter, Vanille und Salz glatt rühren. Die Pekannüsse unterheben.",
    "Die Masse auf den Boden giessen und mit einem Spatel gleichmässig verstreichen.",
    "## Backen und kühlen",
    "Zurück in den Ofen und 30 Minuten backen, bis die Füllung kräftig blubbert.",
