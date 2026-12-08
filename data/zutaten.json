@@ -1063,6 +1063,42 @@
    ],
    "vorrat": false,
    "einkaufen": true
+  },
+  {
+   "name": "Haselnussmus",
+   "oberbegriff": "Nuss- & Samenmus",
+   "schreibweisen": [
+    "Haselnussmus"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Mandelmus",
+   "oberbegriff": "Nuss- & Samenmus",
+   "schreibweisen": [
+    "Mandelmus"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Haselnüsse",
+   "oberbegriff": "Nüsse",
+   "schreibweisen": [
+    "Haselnüsse"
+   ],
+   "vorrat": false,
+   "einkaufen": true
+  },
+  {
+   "name": "Himbeerkonfitüre",
+   "oberbegriff": "Konfitüre",
+   "schreibweisen": [
+    "Himbeerkonfitüre"
+   ],
+   "vorrat": false,
+   "einkaufen": true
   }
  ],
  "regeln": [
@@ -1267,6 +1303,13 @@
    "schreibweise": "schwarzer Kakao",
    "alt": [
     "Kakaopulver (ungesüsst)"
+   ]
+  },
+  {
+   "rezept": "linzer-thumbprint-cookies",
+   "schreibweise": "Haselnussmus",
+   "alt": [
+    "Mandelmus"
    ]
   }
  ],
