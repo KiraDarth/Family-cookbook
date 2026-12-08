@@ -110,15 +110,6 @@
    "einkaufen": true
   },
   {
-   "name": "Margarine",
-   "oberbegriff": "Fett",
-   "schreibweisen": [
-    "Margarine"
-   ],
-   "vorrat": false,
-   "einkaufen": true
-  },
-  {
    "name": "Haferflocken",
    "oberbegriff": "Getreide",
    "schreibweisen": [
