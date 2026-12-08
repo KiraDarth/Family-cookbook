@@ -5293,5 +5293,150 @@
    "6": "Natives Kokosfett gibt den Cookies noch mehr süsses, nussiges Kokosaroma."
   },
   "tips": ""
+ },
+ "linzer-thumbprint-cookies": {
+  "createdAt": "2026-12-08T17:00:00.000Z",
+  "updatedAt": "2026-12-08T17:00:00.000Z",
+  "historyCount": 0,
+  "status": "entwurf",
+  "topics": [],
+  "title": "Linzer Thumbprint Cookies",
+  "intro": "Die beliebte österreichische Haselnuss-Himbeer-Kombination als Thumbprint-Cookie: ein richtig nussiger Teig, in gehackten Haselnüssen gewälzt und mit Himbeerkonfitüre gefüllt.",
+  "servings": 20,
+  "yieldUnit": "Stück",
+  "prepTime": "25 Min",
+  "cookTime": "18 Min",
+  "chapter": "Süsses & Gebäck",
+  "subchapter": "Cookies",
+  "keywords": [
+   "Gebäck",
+   "Cookies",
+   "Thumbprint",
+   "Linzer",
+   "Haselnuss",
+   "Himbeere",
+   "Weihnachtsgebäck"
+  ],
+  "photo": "images/linzer-thumbprint-cookies.jpg",
+  "source": "Vegan Cookies Invade Your Cookie Jar (Isa Chandra Moskowitz & Terry Hope Romero), «Linzertorte Thumbprint Cookies», S. 190–191",
+  "ingredients": [
+   {
+    "heading": "Teig"
+   },
+   {
+    "amount": "80",
+    "unit": "ml",
+    "name": "Rapsöl",
+    "note": "",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "110",
+    "unit": "g",
+    "name": "brauner Zucker",
+    "note": "",
+    "orig": {
+     "amount": "½",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "130",
+    "unit": "g",
+    "name": "Haselnussmus",
+    "note": "oder Mandelmus",
+    "orig": {
+     "amount": "½",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "80",
+    "unit": "ml",
+    "name": "Pflanzenmilch",
+    "note": "",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "1",
+    "unit": "TL",
+    "name": "Vanilleextrakt",
+    "note": ""
+   },
+   {
+    "amount": "190",
+    "unit": "g",
+    "name": "Weissmehl",
+    "note": "",
+    "orig": {
+     "amount": "1½",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "2",
+    "unit": "EL",
+    "name": "Maisstärke",
+    "note": ""
+   },
+   {
+    "amount": "½",
+    "unit": "TL",
+    "name": "Salz",
+    "note": ""
+   },
+   {
+    "amount": "¼",
+    "unit": "TL",
+    "name": "Backpulver",
+    "note": ""
+   },
+   {
+    "heading": "Zum Wälzen und Füllen"
+   },
+   {
+    "amount": "70",
+    "unit": "g",
+    "name": "Haselnüsse",
+    "note": "fein gehackt",
+    "orig": {
+     "amount": "½",
+     "unit": "Cup"
+    }
+   },
+   {
+    "amount": "105",
+    "unit": "g",
+    "name": "Himbeerkonfitüre",
+    "note": "",
+    "orig": {
+     "amount": "⅓",
+     "unit": "Cup"
+    }
+   }
+  ],
+  "steps": [
+   "## Teig",
+   "In einer grossen Schüssel Öl, braunen Zucker und Haselnussmus mit einer Gabel kräftig verrühren. Pflanzenmilch und Vanille untermischen. Mehl, Maisstärke, Salz und Backpulver dazusieben und gut mischen, bis ein fester Teig entsteht.",
+   "## Vorbereiten",
+   "Ofen auf 175 °C vorheizen. Ein Blech mit Backpapier belegen. Eine kleine Schüssel Wasser bereitstellen. Die gehackten Haselnüsse auf einem grossen Teller verteilen.",
+   "## Formen",
+   "Je 30 g Teig zu einer walnussgrossen Kugel rollen. Ganz kurz ins Wasser tauchen und fest in den Haselnüssen wälzen, bis sie rundum bedeckt ist. Aufs Blech setzen.",
+   "Mit dem Stielende eines Kochlöffels oder dem Daumen eine tiefe Mulde in die Mitte drücken. Mit der anderen Hand das Cookie dabei festhalten, damit es seine Form behält. Alle 20 Cookies passen auf ein Blech, sie laufen nicht breit.",
+   "## Füllen und backen",
+   "In jede Mulde 1 TL Himbeerkonfitüre geben. Ein kleiner Babylöffel eignet sich dafür sehr gut.",
+   "18 Minuten backen. Herausnehmen und 5 Minuten auf dem Blech abkühlen lassen, dann auf einem Gitter vollständig auskühlen lassen. Luftdicht verschlossen aufbewahren."
+  ],
+  "stepTips": {
+   "3": "Die Haselnüsse am einfachsten im Mixer mit Metallmesser hacken.\nDie Körnung darf von mehlig bis kiesgross reichen.\nKein Stück sollte grösser als eine Erbse sein, sonst halten die Nüsse beim Wälzen schlecht am Teig.",
+   "1": "Mit Mandelmus statt Haselnussmus schmecken die Cookies weniger intensiv nach Haselnuss."
+  },
+  "tips": ""
  }
 }
